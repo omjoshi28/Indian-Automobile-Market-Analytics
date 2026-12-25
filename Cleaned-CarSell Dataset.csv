@@ -1,0 +1,1001 @@
+Brand,Model Name,Model Variant,Car Type,Transmission,Fuel Type,Year,Kilometers,Owner Number,State,Accidental,Price,Vehicle Age ,Price Segment ,KilometerSegment,Brand Origin,VehicleKey
+Mahindra,TUV300,AX5,SUV,Manual,CNG,2017,164654,1,Rajasthan,No,547253,7,Economy,VeryHigh-Usage,Indian,Mahindra|TUV300|AX5|SUV|CNG|Manual
+Skoda,Rapid,Style,Sedan,Manual,Petrol,2018,41351,1,Maharashtra,No,512050,6,Economy,Medium-Usage,International,Skoda|Rapid|Style|Sedan|Petrol|Manual
+Maruti Suzuki,Alto,Z,Hatchback,Manual,Diesel,2002,119090,3,Tamil Nadu,No,678923,22,Mid-Range,High-Usage,Indian,Maruti Suzuki|Alto|Z|Hatchback|Diesel|Manual
+Hyundai,Grand i10,Magna,Hatchback,Manual,Diesel,2013,19979,1,Andhra Pradesh,No,522500,11,Economy,Low-Usage,International,Hyundai|Grand i10|Magna|Hatchback|Diesel|Manual
+Mahindra,XUV500,W8,SUV,Manual,Petrol,2011,130591,3,Bihar,No,401182,13,Economy,VeryHigh-Usage,Indian,Mahindra|XUV500|W8|SUV|Petrol|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Diesel,2019,71192,1,Uttar Pradesh,No,219848,5,Budget,Medium-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Diesel|Manual
+MG,Hector,Smart,SUV,Manual,CNG,2023,61255,2,Maharashtra,No,1092070,1,Premium,Medium-Usage,International,MG|Hector|Smart|SUV|CNG|Manual
+Maruti Suzuki,Baleno,L,Hatchback,Manual,Diesel,2017,55072,1,Gujarat,No,643104,7,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,L,Hatchback,Manual,Electric,2022,130490,1,Bihar,No,1128600,2,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|L|Hatchback|Electric|Manual
+Maruti Suzuki,Swift,V,Sedan,Automatic,Petrol,2018,103459,1,Gujarat,No,181046,6,Budget,High-Usage,Indian,Maruti Suzuki|Swift|V|Sedan|Petrol|Automatic
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Diesel,2023,121723,2,West Bengal,No,1448370,1,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Diesel|Manual
+Maruti Suzuki,Alto,V,Hatchback,Automatic,Petrol,2022,85557,1,Tamil Nadu,No,631620,2,Mid-Range,High-Usage,Indian,Maruti Suzuki|Alto|V|Hatchback|Petrol|Automatic
+Audi,A6,Technology,Sedan,Manual,Petrol,2023,158217,2,Tamil Nadu,No,344850,1,Economy,VeryHigh-Usage,International,Audi|A6|Technology|Sedan|Petrol|Manual
+Toyota,Urban Cruiser,E,SUV,Manual,CNG,2021,61128,2,Kerala,No,652951,3,Mid-Range,Medium-Usage,International,Toyota|Urban Cruiser|E|SUV|CNG|Manual
+Honda,City,V,Sedan,Manual,Petrol,2019,56808,2,Gujarat,No,1008065,5,Premium,Medium-Usage,International,Honda|City|V|Sedan|Petrol|Manual
+Hyundai,Verna,Base,Sedan,Automatic,Diesel,2018,138237,1,Maharashtra,No,724185,6,Mid-Range,VeryHigh-Usage,International,Hyundai|Verna|Base|Sedan|Diesel|Automatic
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Petrol,2023,77112,2,Madhya Pradesh,No,1381908,1,Premium,High-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Petrol|Manual
+Honda,Jazz,V,Sedan,Manual,Diesel,2017,160862,2,Maharashtra,No,531069,7,Economy,VeryHigh-Usage,International,Honda|Jazz|V|Sedan|Diesel|Manual
+Honda,Brio,E,Hatchback,Manual,Petrol,2018,93897,2,Tamil Nadu,No,766365,6,Mid-Range,High-Usage,International,Honda|Brio|E|Hatchback|Petrol|Manual
+Tata,Harrier,XZA+,SUV,Automatic,Petrol,2023,79179,2,Haryana,No,588038,1,Economy,High-Usage,Indian,Tata|Harrier|XZA+|SUV|Petrol|Automatic
+Hyundai,Venue,Magna,SUV,Manual,Diesel,2022,154045,1,Tamil Nadu,No,259875,2,Budget,VeryHigh-Usage,International,Hyundai|Venue|Magna|SUV|Diesel|Manual
+Ford,Aspire,Trend+,Sedan,Manual,Petrol,2015,144399,1,Telangana,No,274312,9,Budget,VeryHigh-Usage,International,Ford|Aspire|Trend+|Sedan|Petrol|Manual
+Maruti Suzuki,Celerio,L,Hatchback,Automatic,Petrol,2020,40821,2,Tamil Nadu,No,715545,4,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Celerio|L|Hatchback|Petrol|Automatic
+Toyota,Urban Cruiser,G,SUV,Manual,Petrol,2022,177372,1,Gujarat,No,1386000,2,Premium,VeryHigh-Usage,International,Toyota|Urban Cruiser|G|SUV|Petrol|Manual
+Mahindra,XUV500,AX3,SUV,Automatic,Hybrid,2018,80372,1,Gujarat,No,649936,6,Mid-Range,High-Usage,Indian,Mahindra|XUV500|AX3|SUV|Hybrid|Automatic
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Diesel,2020,146824,2,Maharashtra,No,1086277,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Diesel|Manual
+Chevrolet,Tavera,LTZ,MPV,Manual,Petrol,2009,29252,1,Maharashtra,No,665500,15,Mid-Range,Low-Usage,International,Chevrolet|Tavera|LTZ|MPV|Petrol|Manual
+Toyota,Innova,VX,MPV,Automatic,Diesel,2015,22818,1,Telangana,Yes,510404,9,Economy,Low-Usage,International,Toyota|Innova|VX|MPV|Diesel|Automatic
+Tata,Altroz,XT,Hatchback,Manual,Petrol,2020,43007,1,Maharashtra,No,770000,4,Mid-Range,Medium-Usage,Indian,Tata|Altroz|XT|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Manual,CNG,2022,50262,1,Tamil Nadu,No,1571011,2,Luxury,Medium-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|CNG|Manual
+Hyundai,Aura,Magna,Sedan,Manual,Petrol,2022,41595,1,Uttar Pradesh,No,1083000,2,Premium,Medium-Usage,International,Hyundai|Aura|Magna|Sedan|Petrol|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Petrol,2015,81075,2,Gujarat,No,412658,9,Economy,High-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Petrol|Manual
+Hyundai,Verna,SX,Sedan,Manual,Petrol,2011,56963,1,Maharashtra,No,550035,13,Economy,Medium-Usage,International,Hyundai|Verna|SX|Sedan|Petrol|Manual
+Hyundai,Creta,Magna,SUV,Automatic,Petrol,2015,156616,2,Delhi,No,528273,9,Economy,VeryHigh-Usage,International,Hyundai|Creta|Magna|SUV|Petrol|Automatic
+Maruti Suzuki,Baleno,L,Hatchback,Manual,CNG,2018,144095,1,Maharashtra,No,895356,6,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|CNG|Manual
+Ford,Figo,Trend,Sedan,Manual,Diesel,2015,154823,1,Maharashtra,No,493762,9,Economy,VeryHigh-Usage,International,Ford|Figo|Trend|Sedan|Diesel|Manual
+BMW,5 Series,Sport,Luxury,Manual,Petrol,2020,31389,1,West Bengal,No,2299000,4,Luxury,Medium-Usage,International,BMW|5 Series|Sport|Luxury|Petrol|Manual
+Maruti Suzuki,Dzire,L,Sedan,Automatic,Diesel,2016,136997,1,Gujarat,No,579348,8,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Diesel|Automatic
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Petrol,2022,16484,1,Gujarat,No,2019600,2,Luxury,Low-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,L,Hatchback,Manual,Petrol,2005,43132,2,Tamil Nadu,No,613324,19,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Petrol|Manual
+Tata,Altroz,XE,Hatchback,Manual,Petrol,2023,178219,1,Maharashtra,No,247500,1,Budget,VeryHigh-Usage,Indian,Tata|Altroz|XE|Hatchback|Petrol|Manual
+Volkswagen,Ameo,Trendline,Sedan,Manual,Diesel,2020,106581,1,Tamil Nadu,No,1018875,4,Premium,High-Usage,International,Volkswagen|Ameo|Trendline|Sedan|Diesel|Manual
+Hyundai,Verna,SX,Sedan,Manual,Petrol,2011,56187,2,Telangana,No,792051,13,Mid-Range,Medium-Usage,International,Hyundai|Verna|SX|Sedan|Petrol|Manual
+Jaguar,XE,Prestige,Sedan,Manual,Petrol,2021,69039,1,Maharashtra,No,909150,3,Mid-Range,Medium-Usage,International,Jaguar|XE|Prestige|Sedan|Petrol|Manual
+Tata,Nexon,XE,SUV,Automatic,Petrol,2017,55726,2,Punjab,No,646842,7,Mid-Range,Medium-Usage,Indian,Tata|Nexon|XE|SUV|Petrol|Automatic
+Toyota,Urban Cruiser,G+,SUV,Manual,Diesel,2021,46267,2,Uttar Pradesh,Yes,488348,3,Economy,Medium-Usage,International,Toyota|Urban Cruiser|G+|SUV|Diesel|Manual
+Honda,Brio,VX,Hatchback,Manual,Hybrid,2019,112576,2,Rajasthan,No,875605,5,Mid-Range,High-Usage,International,Honda|Brio|VX|Hatchback|Hybrid|Manual
+Hyundai,Creta,Asta,SUV,Automatic,Electric,2020,11067,1,Telangana,No,2096325,4,Luxury,Low-Usage,International,Hyundai|Creta|Asta|SUV|Electric|Automatic
+Mahindra,TUV300,AX5,SUV,Manual,Diesel,2020,32475,1,Rajasthan,No,798000,4,Mid-Range,Medium-Usage,Indian,Mahindra|TUV300|AX5|SUV|Diesel|Manual
+Honda,City,VX,Sedan,Manual,Petrol,2022,109965,1,Gujarat,No,313500,2,Economy,High-Usage,International,Honda|City|VX|Sedan|Petrol|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Manual,Diesel,2023,158005,2,Maharashtra,No,784080,1,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Diesel|Manual
+Volkswagen,Vento,GT,Sedan,Manual,Hybrid,2022,12104,1,North East,No,852862,2,Mid-Range,Low-Usage,International,Volkswagen|Vento|GT|Sedan|Hybrid|Manual
+Renault,Kwid,RXE,Hatchback,Manual,Petrol,2017,117087,2,Maharashtra,No,1016400,7,Premium,High-Usage,International,Renault|Kwid|RXE|Hatchback|Petrol|Manual
+Ford,Aspire,Ambiente,Sedan,Manual,Petrol,2018,84985,1,Karnataka,No,636405,6,Mid-Range,High-Usage,International,Ford|Aspire|Ambiente|Sedan|Petrol|Manual
+Toyota,Urban Cruiser,E,SUV,Manual,Petrol,2022,108368,1,Madhya Pradesh,No,1421437,2,Premium,High-Usage,International,Toyota|Urban Cruiser|E|SUV|Petrol|Manual
+Hyundai,i20,Magna,Hatchback,Automatic,Petrol,2015,165099,1,Jharkhand,No,713212,9,Mid-Range,VeryHigh-Usage,International,Hyundai|i20|Magna|Hatchback|Petrol|Automatic
+Maruti Suzuki,Swift,L,Sedan,Manual,Petrol,2018,49985,1,Uttar Pradesh,No,181944,6,Budget,Medium-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Manual
+Honda,WR-V,S,SUV,Manual,Petrol,2018,58511,1,Tamil Nadu,No,1055092,6,Premium,Medium-Usage,International,Honda|WR-V|S|SUV|Petrol|Manual
+Hyundai,Venue,Asta,SUV,Manual,Petrol,2022,79908,1,Tamil Nadu,No,1708245,2,Luxury,High-Usage,International,Hyundai|Venue|Asta|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,L,MPV,Automatic,Petrol,2012,147686,2,Delhi,No,379494,12,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|Petrol|Automatic
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Diesel,2020,127935,1,Maharashtra,No,742500,4,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Petrol,2017,48184,2,Telangana,No,338800,7,Economy,Medium-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Petrol|Manual
+Honda,Brio,V,Hatchback,Automatic,Diesel,2014,33052,1,Maharashtra,No,665500,10,Mid-Range,Medium-Usage,International,Honda|Brio|V|Hatchback|Diesel|Automatic
+Maruti Suzuki,Ignis,V,Hatchback,Manual,CNG,2023,39505,1,Rajasthan,No,1263500,1,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|CNG|Manual
+Ford,Aspire,Titanium+,Sedan,Manual,Diesel,2015,27208,1,Maharashtra,No,438900,9,Economy,Low-Usage,International,Ford|Aspire|Titanium+|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,L,Sedan,Automatic,Petrol,2022,143042,2,Karnataka,Yes,588698,2,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Petrol|Automatic
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Electric,2019,41799,1,West Bengal,Yes,216693,5,Budget,Medium-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Electric|Manual
+Volkswagen,Vento,GT,Sedan,Manual,Diesel,2014,178918,2,Maharashtra,No,227601,10,Budget,VeryHigh-Usage,International,Volkswagen|Vento|GT|Sedan|Diesel|Manual
+Tata,Tiago,XM,Hatchback,Manual,Petrol,2021,129217,2,Uttar Pradesh,No,1191300,3,Premium,VeryHigh-Usage,Indian,Tata|Tiago|XM|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Petrol,2020,53312,1,Karnataka,No,1240272,4,Premium,Medium-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Petrol|Manual
+Hyundai,Aura,Magna,Sedan,Manual,Diesel,2021,89456,1,Maharashtra,No,909150,3,Mid-Range,High-Usage,International,Hyundai|Aura|Magna|Sedan|Diesel|Manual
+Hyundai,Verna,Era,Sedan,Manual,Petrol,2021,123712,1,West Bengal,No,1254000,3,Premium,VeryHigh-Usage,International,Hyundai|Verna|Era|Sedan|Petrol|Manual
+Honda,Jazz,VX,Sedan,Manual,Petrol,2015,52891,2,Gujarat,No,952061,9,Mid-Range,Medium-Usage,International,Honda|Jazz|VX|Sedan|Petrol|Manual
+Renault,Kiger,RXZ,SUV,Manual,Petrol,2022,18474,1,Delhi,No,1501500,2,Luxury,Low-Usage,International,Renault|Kiger|RXZ|SUV|Petrol|Manual
+Honda,WR-V,ZX,SUV,Manual,CNG,2020,54276,1,Maharashtra,No,824780,4,Mid-Range,Medium-Usage,International,Honda|WR-V|ZX|SUV|CNG|Manual
+Maruti Suzuki,Alto,ZX,Hatchback,Manual,Petrol,2021,64454,1,Punjab,Yes,230995,3,Budget,Medium-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Petrol|Manual
+Ford,EcoSport,Trend+,SUV,Manual,Petrol,2016,23787,2,Gujarat,No,426888,8,Economy,Low-Usage,International,Ford|EcoSport|Trend+|SUV|Petrol|Manual
+Kia,Sonet,GTX,SUV,Manual,Petrol,2020,164428,1,Delhi,No,1472625,4,Premium,VeryHigh-Usage,International,Kia|Sonet|GTX|SUV|Petrol|Manual
+Hyundai,Aura,Asta,Sedan,Manual,Diesel,2020,88747,1,Delhi,No,1454640,4,Premium,High-Usage,International,Hyundai|Aura|Asta|Sedan|Diesel|Manual
+Hyundai,Verna,Base,Sedan,Manual,Petrol,2013,150189,2,Maharashtra,No,189667,11,Budget,VeryHigh-Usage,International,Hyundai|Verna|Base|Sedan|Petrol|Manual
+Tata,Tigor,XZA+,Sedan,Manual,Petrol,2023,167664,2,Tamil Nadu,No,1241460,1,Premium,VeryHigh-Usage,Indian,Tata|Tigor|XZA+|Sedan|Petrol|Manual
+Tata,Tigor,XM,Sedan,Manual,Diesel,2021,100047,1,Madhya Pradesh,No,1353750,3,Premium,High-Usage,Indian,Tata|Tigor|XM|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Diesel,2010,22148,1,Telangana,No,862125,14,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Manual
+Ford,Aspire,Ambiente,Sedan,Manual,Diesel,2015,73502,2,Tamil Nadu,No,1008065,9,Premium,Medium-Usage,International,Ford|Aspire|Ambiente|Sedan|Diesel|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,Petrol,2011,113252,3,Maharashtra,No,142931,13,Budget,High-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Petrol|Manual
+Hyundai,Verna,Era,Sedan,Manual,Petrol,2018,150432,1,Madhya Pradesh,No,142143,6,Budget,VeryHigh-Usage,International,Hyundai|Verna|Era|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Diesel,2017,173661,1,Maharashtra,No,1042387,7,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Manual
+Volkswagen,Vento,Comfortline,Sedan,Manual,Petrol,2013,91262,2,Maharashtra,No,132008,11,Budget,High-Usage,International,Volkswagen|Vento|Comfortline|Sedan|Petrol|Manual
+Mahindra,TUV300,W8,SUV,Manual,Diesel,2015,43776,1,Maharashtra,No,889350,9,Mid-Range,Medium-Usage,Indian,Mahindra|TUV300|W8|SUV|Diesel|Manual
+Honda,City,ZX,Sedan,Manual,Petrol,2012,74509,1,Kerala,No,839509,12,Mid-Range,Medium-Usage,International,Honda|City|ZX|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,CNG,2020,150427,1,Delhi,No,1254000,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|CNG|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Petrol,2010,178977,3,West Bengal,No,374343,14,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Dzire,L,Sedan,Manual,Petrol,2013,158129,2,Tamil Nadu,No,436993,11,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Petrol|Manual
+Tata,Harrier,XZA+,SUV,Manual,Petrol,2023,159279,1,Maharashtra,No,519750,1,Economy,VeryHigh-Usage,Indian,Tata|Harrier|XZA+|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Petrol,2019,123917,1,Maharashtra,No,462000,5,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Manual
+Hyundai,Grand i10,Era,Hatchback,Manual,Petrol,2018,56043,2,Goa,No,661861,6,Mid-Range,Medium-Usage,International,Hyundai|Grand i10|Era|Hatchback|Petrol|Manual
+Mahindra,Bolero,W11,SUV,Automatic,Petrol,2018,125845,2,Telangana,No,528273,6,Economy,VeryHigh-Usage,Indian,Mahindra|Bolero|W11|SUV|Petrol|Automatic
+Ford,Endeavour,Titanium+,SUV,Manual,Diesel,2009,147808,2,Maharashtra,No,670824,15,Mid-Range,VeryHigh-Usage,International,Ford|Endeavour|Titanium+|SUV|Diesel|Manual
+Renault,Kiger,RXZ,SUV,Automatic,Petrol,2021,119889,1,Tamil Nadu,No,476437,3,Economy,High-Usage,International,Renault|Kiger|RXZ|SUV|Petrol|Automatic
+Chevrolet,Beat,LS,Hatchback,Manual,Electric,2012,41711,1,Gujarat,No,266200,12,Budget,Medium-Usage,International,Chevrolet|Beat|LS|Hatchback|Electric|Manual
+Renault,Kwid,RXL,Hatchback,Manual,Petrol,2017,117393,1,Delhi,Yes,780734,7,Mid-Range,High-Usage,International,Renault|Kwid|RXL|Hatchback|Petrol|Manual
+Hyundai,Grand i10,SX,Hatchback,Manual,CNG,2015,170118,1,Rajasthan,No,426431,9,Economy,VeryHigh-Usage,International,Hyundai|Grand i10|SX|Hatchback|CNG|Manual
+Mahindra,TUV300,AX7,SUV,Automatic,Petrol,2019,36933,1,Tamil Nadu,No,1156155,5,Premium,Medium-Usage,Indian,Mahindra|TUV300|AX7|SUV|Petrol|Automatic
+Maruti Suzuki,Alto,ZX,Hatchback,Manual,Petrol,2007,109511,2,Tamil Nadu,No,431244,17,Economy,High-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Petrol|Manual
+Honda,Amaze,ZX,Sedan,Manual,Diesel,2020,82688,1,Andhra Pradesh,No,1695978,4,Luxury,High-Usage,International,Honda|Amaze|ZX|Sedan|Diesel|Manual
+Hyundai,i20,Era,Hatchback,Manual,Petrol,2009,87425,3,West Bengal,Yes,260611,15,Budget,High-Usage,International,Hyundai|i20|Era|Hatchback|Petrol|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Diesel,2009,175444,3,Maharashtra,No,258637,15,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Diesel|Manual
+Mahindra,XUV500,W8(O),SUV,Manual,Petrol,2014,62867,2,Odisha,No,714046,10,Mid-Range,Medium-Usage,Indian,Mahindra|XUV500|W8(O)|SUV|Petrol|Manual
+Maruti Suzuki,Alto,ZX,Hatchback,Automatic,Petrol,2023,20032,1,Gujarat,No,522720,1,Economy,Low-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Petrol|Automatic
+Renault,Kwid,RXT,Hatchback,Manual,Diesel,2017,93177,1,Odisha,No,173565,7,Budget,High-Usage,International,Renault|Kwid|RXT|Hatchback|Diesel|Manual
+Maruti Suzuki,Alto,Base,Hatchback,Manual,Petrol,2014,110016,3,Maharashtra,No,204187,10,Budget,High-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,Diesel,2023,75662,1,Tamil Nadu,Yes,814935,1,Mid-Range,High-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Diesel|Manual
+Audi,A6,Technology,Sedan,Manual,Petrol,2023,123120,2,Maharashtra,No,1103520,1,Premium,VeryHigh-Usage,International,Audi|A6|Technology|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Automatic,Diesel,2010,116869,2,Bihar,No,684699,14,Mid-Range,High-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Automatic
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,Petrol,2020,29637,1,Karnataka,No,346500,4,Economy,Low-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Manual
+MG,Hector,Savvy,SUV,Manual,Petrol,2019,164606,2,Tamil Nadu,No,747054,5,Mid-Range,VeryHigh-Usage,International,MG|Hector|Savvy|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Petrol,2013,156979,3,Maharashtra,No,464526,11,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Petrol|Manual
+Hyundai,Grand i10,SX,Hatchback,Manual,Petrol,2020,78586,1,Delhi,No,957000,4,Mid-Range,High-Usage,International,Hyundai|Grand i10|SX|Hatchback|Petrol|Manual
+Honda,City,V,Sedan,Automatic,Petrol,2018,42015,2,Maharashtra,No,566473,6,Economy,Medium-Usage,International,Honda|City|V|Sedan|Petrol|Automatic
+Renault,Kwid,RXT,Hatchback,Manual,Diesel,2019,146439,1,Maharashtra,No,288750,5,Budget,VeryHigh-Usage,International,Renault|Kwid|RXT|Hatchback|Diesel|Manual
+MG,Hector,Sharp,SUV,Manual,CNG,2021,17621,1,Delhi,No,1097250,3,Premium,Low-Usage,International,MG|Hector|Sharp|SUV|CNG|Manual
+Volkswagen,Taigun,Trendline,SUV,Manual,Diesel,2023,67275,2,Tamil Nadu,No,1326402,1,Premium,Medium-Usage,International,Volkswagen|Taigun|Trendline|SUV|Diesel|Manual
+Volkswagen,Ameo,Highline+,Sedan,Manual,Petrol,2016,81159,2,Karnataka,No,392025,8,Economy,High-Usage,International,Volkswagen|Ameo|Highline+|Sedan|Petrol|Manual
+Toyota,Glanza,V,Hatchback,Manual,Petrol,2023,54973,1,Maharashtra,No,574200,1,Economy,Medium-Usage,International,Toyota|Glanza|V|Hatchback|Petrol|Manual
+Honda,WR-V,ZX,SUV,Manual,Petrol,2017,127152,2,Tamil Nadu,No,633928,7,Mid-Range,VeryHigh-Usage,International,Honda|WR-V|ZX|SUV|Petrol|Manual
+Tata,Altroz,XE,Hatchback,Manual,Petrol,2020,142936,1,North East,No,1353750,4,Premium,VeryHigh-Usage,Indian,Tata|Altroz|XE|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,Base,Sedan,Automatic,Petrol,2021,110798,1,Telangana,No,1551825,3,Luxury,High-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Petrol|Automatic
+Honda,Brio,S,Hatchback,Automatic,CNG,2013,131304,2,Punjab,No,216220,11,Budget,VeryHigh-Usage,International,Honda|Brio|S|Hatchback|CNG|Automatic
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Diesel,2023,63620,1,Karnataka,No,1435500,1,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Diesel|Manual
+Honda,WR-V,ZX,SUV,Automatic,Diesel,2020,43968,1,Delhi,No,1372140,4,Premium,Medium-Usage,International,Honda|WR-V|ZX|SUV|Diesel|Automatic
+Volkswagen,Vento,GT,Sedan,Manual,Petrol,2011,165992,3,Maharashtra,Yes,392825,13,Economy,VeryHigh-Usage,International,Volkswagen|Vento|GT|Sedan|Petrol|Manual
+Kia,Seltos,HTK,SUV,Manual,Petrol,2022,21338,1,Maharashtra,No,462000,2,Economy,Low-Usage,International,Kia|Seltos|HTK|SUV|Petrol|Manual
+Honda,City,S,Sedan,Manual,Petrol,2022,98950,1,Delhi,No,636405,2,Mid-Range,High-Usage,International,Honda|City|S|Sedan|Petrol|Manual
+Toyota,Fortuner,V,SUV,Manual,Petrol,2017,81631,1,Delhi,No,1195771,7,Premium,High-Usage,International,Toyota|Fortuner|V|SUV|Petrol|Manual
+Volkswagen,Vento,Highline+,Sedan,Manual,Diesel,2022,43023,2,Delhi,No,551760,2,Economy,Medium-Usage,International,Volkswagen|Vento|Highline+|Sedan|Diesel|Manual
+Hyundai,Creta,SX,SUV,Automatic,Electric,2022,83153,1,Delhi,No,972694,2,Mid-Range,High-Usage,International,Hyundai|Creta|SX|SUV|Electric|Automatic
+Skoda,Rapid,Monte Carlo,Sedan,Manual,Petrol,2013,96972,2,Maharashtra,No,836054,11,Mid-Range,High-Usage,International,Skoda|Rapid|Monte Carlo|Sedan|Petrol|Manual
+Mahindra,Thar,W11,SUV,Manual,Petrol,2023,58436,1,Maharashtra,No,904365,1,Mid-Range,Medium-Usage,Indian,Mahindra|Thar|W11|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Diesel,2018,58704,1,Telangana,No,1125432,6,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Diesel|Manual
+Hyundai,Verna,Sportz,Sedan,Manual,CNG,2006,175933,2,Karnataka,No,432441,18,Economy,VeryHigh-Usage,International,Hyundai|Verna|Sportz|Sedan|CNG|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Petrol,2023,16042,1,Himachal Pradesh,No,1846800,1,Luxury,Low-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,L,Sedan,Manual,Petrol,2023,161528,2,Uttar Pradesh,No,343094,1,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Automatic,Petrol,2022,80510,1,Karnataka,No,1364299,2,Premium,High-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Petrol|Automatic
+Volkswagen,Taigun,Highline+,SUV,Manual,Hybrid,2022,77685,1,Delhi,No,633055,2,Mid-Range,High-Usage,International,Volkswagen|Taigun|Highline+|SUV|Hybrid|Manual
+Honda,WR-V,ZX,SUV,Manual,Diesel,2019,92609,1,Karnataka,No,1367399,5,Premium,High-Usage,International,Honda|WR-V|ZX|SUV|Diesel|Manual
+Maruti Suzuki,Swift,Z,Sedan,Manual,Petrol,2019,137175,1,Delhi,No,864084,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|Petrol|Manual
+Volkswagen,Polo,Highline,Hatchback,Manual,Diesel,2019,139690,2,Maharashtra,No,254100,5,Budget,VeryHigh-Usage,International,Volkswagen|Polo|Highline|Hatchback|Diesel|Manual
+Maruti Suzuki,Baleno,L,Hatchback,Manual,Petrol,2020,94138,2,Kerala,No,837872,4,Mid-Range,High-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Petrol,2002,108725,2,Gujarat,No,479160,22,Economy,High-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Petrol|Manual
+Toyota,Innova,G+,MPV,Manual,CNG,2016,138341,2,Gujarat,No,337953,8,Economy,VeryHigh-Usage,International,Toyota|Innova|G+|MPV|CNG|Manual
+Honda,WR-V,V,SUV,Manual,Petrol,2020,28710,1,Tamil Nadu,No,1039500,4,Premium,Low-Usage,International,Honda|WR-V|V|SUV|Petrol|Manual
+Ford,Endeavour,Titanium,SUV,Manual,Petrol,2021,142862,1,Tamil Nadu,No,606375,3,Mid-Range,VeryHigh-Usage,International,Ford|Endeavour|Titanium|SUV|Petrol|Manual
+Hyundai,Verna,Era,Sedan,Manual,Petrol,2021,132728,1,Kerala,No,879937,3,Mid-Range,VeryHigh-Usage,International,Hyundai|Verna|Era|Sedan|Petrol|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Diesel,2023,47837,2,Kerala,No,1123584,1,Premium,Medium-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Diesel|Manual
+Jaguar,XE,Portfolio,Sedan,Automatic,Diesel,2017,59610,1,Uttar Pradesh,No,181375,7,Budget,Medium-Usage,International,Jaguar|XE|Portfolio|Sedan|Diesel|Automatic
+Ford,Aspire,Ambiente,Sedan,Manual,CNG,2015,97737,1,Tamil Nadu,No,362750,9,Economy,High-Usage,International,Ford|Aspire|Ambiente|Sedan|CNG|Manual
+Audi,Q7,Premium,Luxury,Manual,Petrol,2018,129054,1,Delhi,No,1206975,6,Premium,VeryHigh-Usage,International,Audi|Q7|Premium|Luxury|Petrol|Manual
+Tata,Harrier,XZA,SUV,Manual,Petrol,2023,123992,2,Karnataka,No,1448370,1,Premium,VeryHigh-Usage,Indian,Tata|Harrier|XZA|SUV|Petrol|Manual
+Maruti Suzuki,Swift,Base,Sedan,Manual,Diesel,2018,75580,1,Rajasthan,No,164886,6,Budget,High-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Diesel|Manual
+Honda,Amaze,V,Sedan,Manual,Petrol,2021,175230,1,Punjab,No,1218375,3,Premium,VeryHigh-Usage,International,Honda|Amaze|V|Sedan|Petrol|Manual
+Skoda,Superb,Monte Carlo,Sedan,Manual,Hybrid,2019,135090,1,Karnataka,No,172816,5,Budget,VeryHigh-Usage,International,Skoda|Superb|Monte Carlo|Sedan|Hybrid|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Diesel,2022,96933,2,Punjab,No,785505,2,Mid-Range,High-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Diesel|Manual
+Tata,Altroz,XZA+,Hatchback,Manual,Petrol,2023,100393,2,Maharashtra,No,653400,1,Mid-Range,High-Usage,Indian,Tata|Altroz|XZA+|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,ZX,Hatchback,Manual,Petrol,2015,107773,2,Uttar Pradesh,No,474012,9,Economy,High-Usage,Indian,Maruti Suzuki|WagonR|ZX|Hatchback|Petrol|Manual
+Hyundai,Venue,Asta,SUV,Manual,Petrol,2019,111099,1,Delhi,Yes,859838,5,Mid-Range,High-Usage,International,Hyundai|Venue|Asta|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,CNG,2022,91038,2,Uttar Pradesh,No,1378453,2,Premium,High-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|CNG|Manual
+Hyundai,Creta,Sportz,SUV,Manual,Diesel,2021,63241,1,Delhi,No,1306305,3,Premium,Medium-Usage,International,Hyundai|Creta|Sportz|SUV|Diesel|Manual
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Petrol,2015,116728,1,Maharashtra,No,635250,9,Mid-Range,High-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Petrol,2019,74591,1,Rajasthan,No,911216,5,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Petrol|Manual
+Volkswagen,Ameo,GT,Sedan,Automatic,Petrol,2020,121200,1,Maharashtra,No,689700,4,Mid-Range,VeryHigh-Usage,International,Volkswagen|Ameo|GT|Sedan|Petrol|Automatic
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Petrol,2018,88115,2,Maharashtra,No,1114177,6,Premium,High-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,Z,Sedan,Manual,CNG,2011,99045,2,Delhi,No,263357,13,Budget,High-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|CNG|Manual
+Mahindra,Bolero,W8(O),SUV,Manual,Petrol,2004,173902,2,Karnataka,No,209632,20,Budget,VeryHigh-Usage,Indian,Mahindra|Bolero|W8(O)|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Automatic,Petrol,2019,91235,1,Tamil Nadu,No,386867,5,Economy,High-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Automatic
+Honda,Brio,VX,Hatchback,Manual,Diesel,2015,72283,2,Karnataka,No,1002170,9,Premium,Medium-Usage,International,Honda|Brio|VX|Hatchback|Diesel|Manual
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Diesel,2012,127100,2,Uttar Pradesh,No,137595,12,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,L,Sedan,Manual,Petrol,2017,129664,1,Tamil Nadu,No,1053360,7,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Petrol,2016,39658,1,Maharashtra,No,1330560,8,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Petrol|Manual
+BMW,X3,M Sport,Luxury,Manual,Petrol,2022,25908,1,Goa,No,731500,2,Mid-Range,Low-Usage,International,BMW|X3|M Sport|Luxury|Petrol|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Automatic,Petrol,2017,108389,1,Maharashtra,No,1143450,7,Premium,High-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Petrol|Automatic
+Range Rover,Evoque,HSE,Luxury,Manual,Petrol,2012,60239,1,Rajasthan,No,600039,12,Mid-Range,Medium-Usage,International,Range Rover|Evoque|HSE|Luxury|Petrol|Manual
+Audi,A4,Premium Plus,Sedan,Manual,Petrol,2010,151474,2,Madhya Pradesh,No,98282,14,Budget,VeryHigh-Usage,International,Audi|A4|Premium Plus|Sedan|Petrol|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Manual,Petrol,2020,48823,1,Karnataka,No,2194500,4,Luxury,Medium-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,Dzire,L,Sedan,Manual,Petrol,2018,164725,2,Karnataka,No,926956,6,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Petrol|Manual
+Mahindra,Thar,W6,SUV,Manual,Petrol,2021,135793,2,Gujarat,No,914760,3,Mid-Range,VeryHigh-Usage,Indian,Mahindra|Thar|W6|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Petrol,2022,127603,2,Telangana,No,392040,2,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Diesel,2015,98936,2,Andhra Pradesh,No,962244,9,Mid-Range,High-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Diesel|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,Petrol,2022,46360,1,Gujarat,Yes,1248691,2,Premium,Medium-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Petrol|Manual
+Toyota,Fortuner,G+,SUV,Automatic,Diesel,2014,14311,1,West Bengal,Yes,795526,10,Mid-Range,Low-Usage,International,Toyota|Fortuner|G+|SUV|Diesel|Automatic
+Toyota,Glanza,V,Hatchback,Manual,Petrol,2022,172571,2,Madhya Pradesh,No,250800,2,Budget,VeryHigh-Usage,International,Toyota|Glanza|V|Hatchback|Petrol|Manual
+Tata,Tiago,XZA+,Hatchback,Manual,Diesel,2020,75900,2,Delhi,No,421080,4,Economy,High-Usage,Indian,Tata|Tiago|XZA+|Hatchback|Diesel|Manual
+Renault,Triber,RXL,MPV,Manual,Petrol,2020,61482,2,Maharashtra,No,926376,4,Mid-Range,Medium-Usage,International,Renault|Triber|RXL|MPV|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Petrol,2010,120916,3,Maharashtra,No,517275,14,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,CNG,2019,131975,2,Delhi,No,677837,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|CNG|Manual
+Toyota,Glanza,ZX,Hatchback,Manual,Petrol,2019,169014,1,Karnataka,No,1185030,5,Premium,VeryHigh-Usage,International,Toyota|Glanza|ZX|Hatchback|Petrol|Manual
+Hyundai,i10,Era,Hatchback,Manual,Petrol,2011,51447,1,Chhattisgarh,No,500032,13,Economy,Medium-Usage,International,Hyundai|i10|Era|Hatchback|Petrol|Manual
+Hyundai,Aura,Asta,Sedan,Manual,Diesel,2023,126859,1,Delhi,No,470250,1,Economy,VeryHigh-Usage,International,Hyundai|Aura|Asta|Sedan|Diesel|Manual
+Toyota,Glanza,V,Hatchback,Automatic,Petrol,2020,150178,1,Gujarat,No,1815000,4,Luxury,VeryHigh-Usage,International,Toyota|Glanza|V|Hatchback|Petrol|Automatic
+Maruti Suzuki,Ignis,L,Hatchback,Manual,Petrol,2021,142695,1,Delhi,Yes,313026,3,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|L|Hatchback|Petrol|Manual
+Renault,Kiger,RXL,SUV,Automatic,Petrol,2022,162177,2,Karnataka,No,1677060,2,Luxury,VeryHigh-Usage,International,Renault|Kiger|RXL|SUV|Petrol|Automatic
+Honda,Jazz,E,Sedan,Manual,Petrol,2017,42655,1,Karnataka,No,1170400,7,Premium,Medium-Usage,International,Honda|Jazz|E|Sedan|Petrol|Manual
+Skoda,Slavia,Ambition,Sedan,Manual,Diesel,2022,77915,1,Karnataka,No,1636470,2,Luxury,High-Usage,International,Skoda|Slavia|Ambition|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Diesel,2014,42517,2,Rajasthan,No,283052,10,Budget,Medium-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Diesel|Manual
+Hyundai,Grand i10,Magna,Hatchback,Manual,Diesel,2014,113835,2,West Bengal,No,479160,10,Economy,High-Usage,International,Hyundai|Grand i10|Magna|Hatchback|Diesel|Manual
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Diesel,2017,126727,1,Telangana,No,181912,7,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Diesel|Manual
+Toyota,Etios,ZX,Sedan,Manual,Diesel,2019,16932,2,Gujarat,No,1320913,5,Premium,Low-Usage,International,Toyota|Etios|ZX|Sedan|Diesel|Manual
+Jaguar,F-Pace,Pure,Luxury,Manual,Diesel,2019,33070,2,Karnataka,No,1416184,5,Premium,Medium-Usage,International,Jaguar|F-Pace|Pure|Luxury|Diesel|Manual
+Honda,Brio,V,Hatchback,Manual,Diesel,2012,155854,3,Maharashtra,No,374343,12,Economy,VeryHigh-Usage,International,Honda|Brio|V|Hatchback|Diesel|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Manual,Petrol,2023,12813,1,Gujarat,No,1848000,1,Luxury,Low-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|Petrol|Manual
+Hyundai,i20,SX(O),Hatchback,Manual,Diesel,2014,163251,2,Chhattisgarh,No,551760,10,Economy,VeryHigh-Usage,International,Hyundai|i20|SX(O)|Hatchback|Diesel|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Diesel,2010,62742,1,Delhi,No,550035,14,Economy,Medium-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Manual
+Hyundai,Aura,SX(O),Sedan,Manual,Petrol,2023,179620,1,Maharashtra,No,235125,1,Budget,VeryHigh-Usage,International,Hyundai|Aura|SX(O)|Sedan|Petrol|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Automatic,Petrol,2022,98669,1,Karnataka,No,1157970,2,Premium,High-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Automatic
+Hyundai,i10,Sportz,Hatchback,Automatic,Petrol,2011,108745,2,Karnataka,No,614922,13,Mid-Range,High-Usage,International,Hyundai|i10|Sportz|Hatchback|Petrol|Automatic
+Maruti Suzuki,Dzire,V,Sedan,Manual,Petrol,2015,19693,1,Delhi,No,1389850,9,Premium,Low-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Petrol|Manual
+Renault,Kiger,RXL,SUV,Manual,Diesel,2022,72681,1,Kerala,Yes,591999,2,Economy,Medium-Usage,International,Renault|Kiger|RXL|SUV|Diesel|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,Electric,2019,151936,1,Gujarat,No,381150,5,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Electric|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Petrol,2019,36138,1,Maharashtra,No,1501038,5,Luxury,Medium-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,L,MPV,Manual,CNG,2013,106518,2,West Bengal,No,145664,11,Budget,High-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|CNG|Manual
+Maruti Suzuki,Alto,Base,Hatchback,Manual,CNG,2011,48670,2,Kerala,No,218405,13,Budget,Medium-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|CNG|Manual
+Hyundai,Creta,SX(O),SUV,Manual,Petrol,2022,138639,2,Andhra Pradesh,No,724185,2,Mid-Range,VeryHigh-Usage,International,Hyundai|Creta|SX(O)|SUV|Petrol|Manual
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Diesel,2018,42918,1,Telangana,No,693000,6,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Diesel|Manual
+MG,Hector,Smart,SUV,Manual,CNG,2023,147341,1,Karnataka,No,658350,1,Mid-Range,VeryHigh-Usage,International,MG|Hector|Smart|SUV|CNG|Manual
+Volkswagen,Taigun,Highline+,SUV,Manual,Diesel,2021,112610,2,Maharashtra,No,686070,3,Mid-Range,High-Usage,International,Volkswagen|Taigun|Highline+|SUV|Diesel|Manual
+MG,ZS EV,Savvy,Luxury,Manual,Petrol,2022,167479,1,Telangana,No,1542750,2,Luxury,VeryHigh-Usage,International,MG|ZS EV|Savvy|Luxury|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Petrol,2009,27550,1,Gujarat,No,862125,15,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Petrol|Manual
+Maruti Suzuki,Ignis,L,Hatchback,Automatic,Petrol,2018,68929,1,West Bengal,No,212224,6,Budget,Medium-Usage,Indian,Maruti Suzuki|Ignis|L|Hatchback|Petrol|Automatic
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Diesel,2019,82194,2,Tamil Nadu,No,766365,5,Mid-Range,High-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Diesel|Manual
+Hyundai,Creta,SX(O),SUV,Manual,Diesel,2017,178500,1,Rajasthan,No,680793,7,Mid-Range,VeryHigh-Usage,International,Hyundai|Creta|SX(O)|SUV|Diesel|Manual
+Mahindra,Scorpio,W11,SUV,Manual,Petrol,2009,63104,2,Karnataka,No,145904,15,Budget,Medium-Usage,Indian,Mahindra|Scorpio|W11|SUV|Petrol|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Petrol,2003,48091,1,Gujarat,No,847000,21,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Automatic,Petrol,2022,13982,1,Tamil Nadu,No,2032800,2,Luxury,Low-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Petrol|Automatic
+Hyundai,Venue,SX,SUV,Manual,Petrol,2023,40276,1,Karnataka,No,577500,1,Economy,Medium-Usage,International,Hyundai|Venue|SX|SUV|Petrol|Manual
+Toyota,Urban Cruiser,G,SUV,Manual,Diesel,2022,175506,1,Gujarat,No,346500,2,Economy,VeryHigh-Usage,International,Toyota|Urban Cruiser|G|SUV|Diesel|Manual
+Mahindra,Bolero,W6,SUV,Manual,Diesel,2017,29336,2,Maharashtra,Yes,909490,7,Mid-Range,Low-Usage,Indian,Mahindra|Bolero|W6|SUV|Diesel|Manual
+Renault,Kwid,RXL,Hatchback,Manual,Petrol,2019,117393,2,Uttar Pradesh,Yes,376223,5,Economy,High-Usage,International,Renault|Kwid|RXL|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Electric,2017,115656,2,Tamil Nadu,No,279510,7,Budget,High-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Electric|Manual
+Hyundai,i10,Base,Hatchback,Manual,Diesel,2008,144294,2,Maharashtra,No,559020,16,Economy,VeryHigh-Usage,International,Hyundai|i10|Base|Hatchback|Diesel|Manual
+Volkswagen,Polo,Trendline,Hatchback,Manual,Diesel,2012,136208,3,Rajasthan,No,382078,12,Economy,VeryHigh-Usage,International,Volkswagen|Polo|Trendline|Hatchback|Diesel|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Electric,2013,41176,1,Maharashtra,Yes,305696,11,Economy,Medium-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Electric|Manual
+Toyota,Fortuner,V,SUV,Manual,Diesel,2016,25905,1,Madhya Pradesh,No,488774,8,Economy,Low-Usage,International,Toyota|Fortuner|V|SUV|Diesel|Manual
+Hyundai,Verna,Asta,Sedan,Automatic,Diesel,2020,38208,1,Karnataka,No,1609300,4,Luxury,Medium-Usage,International,Hyundai|Verna|Asta|Sedan|Diesel|Automatic
+Maruti Suzuki,Alto,V,Hatchback,Automatic,Petrol,2009,139458,3,Haryana,No,646593,15,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|V|Hatchback|Petrol|Automatic
+Hyundai,i10,Magna,Hatchback,Manual,Petrol,2009,101181,3,West Bengal,No,544500,15,Economy,High-Usage,International,Hyundai|i10|Magna|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,ZX,Hatchback,Manual,Petrol,2022,66674,2,Uttarakhand,No,706955,2,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|WagonR|ZX|Hatchback|Petrol|Manual
+Chevrolet,Cruze,LT,Sedan,Manual,Diesel,2010,157181,2,Maharashtra,Yes,444878,14,Economy,VeryHigh-Usage,International,Chevrolet|Cruze|LT|Sedan|Diesel|Manual
+Renault,Kwid,RXT,Hatchback,Manual,Petrol,2022,52598,2,Tamil Nadu,No,926376,2,Mid-Range,Medium-Usage,International,Renault|Kwid|RXT|Hatchback|Petrol|Manual
+Hyundai,i10,Base,Hatchback,Manual,Petrol,2010,118229,3,Haryana,No,352687,14,Economy,High-Usage,International,Hyundai|i10|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Diesel,2022,65692,1,Karnataka,No,1033560,2,Premium,Medium-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Diesel|Manual
+Mahindra,Thar,W11,SUV,Manual,Diesel,2015,96136,2,Delhi,No,1237975,9,Premium,High-Usage,Indian,Mahindra|Thar|W11|SUV|Diesel|Manual
+Maruti Suzuki,Baleno,L,Hatchback,Manual,Diesel,2020,67457,1,Maharashtra,No,1561824,4,Luxury,Medium-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|Diesel|Manual
+Toyota,Etios,ZX,Sedan,Automatic,Petrol,2013,142026,2,Gujarat,No,901299,11,Mid-Range,VeryHigh-Usage,International,Toyota|Etios|ZX|Sedan|Petrol|Automatic
+Ford,Figo,Trend+,Sedan,Manual,Petrol,2010,97210,3,West Bengal,No,262517,14,Budget,High-Usage,International,Ford|Figo|Trend+|Sedan|Petrol|Manual
+Hyundai,Aura,Magna,Sedan,Automatic,CNG,2020,147425,1,Telangana,No,819018,4,Mid-Range,VeryHigh-Usage,International,Hyundai|Aura|Magna|Sedan|CNG|Automatic
+Volkswagen,Vento,Highline,Sedan,Manual,Diesel,2012,40459,1,Gujarat,No,287375,12,Budget,Medium-Usage,International,Volkswagen|Vento|Highline|Sedan|Diesel|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Automatic,Petrol,2021,71051,1,Puducherry,No,1909215,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Automatic
+Honda,WR-V,VX,SUV,Manual,Electric,2022,18451,1,Rajasthan,No,1316700,2,Premium,Low-Usage,International,Honda|WR-V|VX|SUV|Electric|Manual
+Toyota,Urban Cruiser,VX,SUV,Manual,Petrol,2021,32049,1,Tamil Nadu,No,1501500,3,Luxury,Medium-Usage,International,Toyota|Urban Cruiser|VX|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Diesel,2020,118929,2,Gujarat,No,381150,4,Economy,High-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Diesel|Manual
+Tata,Altroz,XE,Hatchback,Manual,Petrol,2023,131670,1,Assam,Yes,593637,1,Economy,VeryHigh-Usage,Indian,Tata|Altroz|XE|Hatchback|Petrol|Manual
+Tata,Tiago,XZ,Hatchback,Manual,CNG,2023,121814,2,Karnataka,No,206910,1,Budget,VeryHigh-Usage,Indian,Tata|Tiago|XZ|Hatchback|CNG|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Diesel,2020,158201,1,Tamil Nadu,No,1504800,4,Luxury,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Diesel|Manual
+Mahindra,XUV500,W6,SUV,Manual,Petrol,2011,32775,1,Karnataka,No,635250,13,Mid-Range,Medium-Usage,Indian,Mahindra|XUV500|W6|SUV|Petrol|Manual
+Hyundai,Aura,Asta,Sedan,Manual,Petrol,2023,97112,2,Karnataka,No,1280083,1,Premium,High-Usage,International,Hyundai|Aura|Asta|Sedan|Petrol|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Diesel,2011,82947,2,Tamil Nadu,No,231594,13,Budget,High-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Diesel|Manual
+BMW,X3,Luxury Line,Luxury,Automatic,Petrol,2016,138858,2,Maharashtra,No,368953,8,Economy,VeryHigh-Usage,International,BMW|X3|Luxury Line|Luxury|Petrol|Automatic
+Ford,Figo,Trend,Sedan,Manual,Petrol,2018,44124,1,Karnataka,No,438900,6,Economy,Medium-Usage,International,Ford|Figo|Trend|Sedan|Petrol|Manual
+Mahindra,Thar,AX7,SUV,Manual,Petrol,2023,84235,1,Rajasthan,Yes,907522,1,Mid-Range,High-Usage,Indian,Mahindra|Thar|AX7|SUV|Petrol|Manual
+Hyundai,i20,Era,Hatchback,Manual,Diesel,2009,131727,3,Kerala,No,205734,15,Budget,VeryHigh-Usage,International,Hyundai|i20|Era|Hatchback|Diesel|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Petrol,2021,74494,1,Delhi,No,1244100,3,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Automatic,Petrol,2017,169864,2,Gujarat,No,1115244,7,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Petrol|Automatic
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,Diesel,2023,42473,1,Telangana,Yes,862577,1,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|Diesel|Manual
+Renault,Kiger,RXT,SUV,Manual,Diesel,2022,155342,1,Telangana,No,866250,2,Mid-Range,VeryHigh-Usage,International,Renault|Kiger|RXT|SUV|Diesel|Manual
+Hyundai,Verna,SX(O),Sedan,Manual,Petrol,2008,40594,1,Maharashtra,No,574750,16,Economy,Medium-Usage,International,Hyundai|Verna|SX(O)|Sedan|Petrol|Manual
+Kia,Carens,HTE,MPV,Manual,Petrol,2023,36339,1,Maharashtra,No,1210000,1,Premium,Medium-Usage,International,Kia|Carens|HTE|MPV|Petrol|Manual
+Ford,Aspire,Trend+,Sedan,Manual,Petrol,2019,112532,1,Maharashtra,No,713212,5,Mid-Range,High-Usage,International,Ford|Aspire|Trend+|Sedan|Petrol|Manual
+Mahindra,XUV500,W10,SUV,Manual,CNG,2014,98241,2,Delhi,Yes,567062,10,Economy,High-Usage,Indian,Mahindra|XUV500|W10|SUV|CNG|Manual
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Petrol,2019,51925,2,Chhattisgarh,No,712773,5,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Petrol|Manual
+Ford,Figo,Titanium,Sedan,Manual,Petrol,2012,71742,2,Delhi,No,704045,12,Mid-Range,Medium-Usage,International,Ford|Figo|Titanium|Sedan|Petrol|Manual
+Maruti Suzuki,Celerio,L,Hatchback,Manual,Petrol,2016,64598,1,Maharashtra,No,321552,8,Economy,Medium-Usage,Indian,Maruti Suzuki|Celerio|L|Hatchback|Petrol|Manual
+Toyota,Fortuner,G,SUV,Manual,Diesel,2023,132032,2,Rajasthan,Yes,321646,1,Economy,VeryHigh-Usage,International,Toyota|Fortuner|G|SUV|Diesel|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Petrol,2020,150018,1,Tamil Nadu,No,445500,4,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Manual,Petrol,2014,84582,3,Madhya Pradesh,No,654588,10,Mid-Range,High-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Petrol|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Manual,Diesel,2019,85799,2,Maharashtra,No,764007,5,Mid-Range,High-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,Petrol,2022,145531,1,Karnataka,No,412500,2,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Manual
+Tata,Harrier,XT,SUV,Manual,CNG,2022,35863,1,West Bengal,No,1206975,2,Premium,Medium-Usage,Indian,Tata|Harrier|XT|SUV|CNG|Manual
+Maruti Suzuki,WagonR,ZX,Hatchback,Manual,Petrol,2007,48835,2,Delhi,No,459993,17,Economy,Medium-Usage,Indian,Maruti Suzuki|WagonR|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,Petrol,2017,71277,1,Maharashtra,No,1138830,7,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,Petrol,2023,156117,2,Maharashtra,No,1161600,1,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Manual
+Maruti Suzuki,Celerio,V,Hatchback,Manual,Petrol,2015,67488,2,Delhi,No,1002170,9,Premium,Medium-Usage,Indian,Maruti Suzuki|Celerio|V|Hatchback|Petrol|Manual
+Mahindra,Thar,AX7,SUV,Manual,Petrol,2019,106117,1,West Bengal,No,1030837,5,Premium,High-Usage,Indian,Mahindra|Thar|AX7|SUV|Petrol|Manual
+Toyota,Etios,G+,Sedan,Manual,Hybrid,2010,47852,2,Karnataka,No,955924,14,Mid-Range,Medium-Usage,International,Toyota|Etios|G+|Sedan|Hybrid|Manual
+Honda,Brio,ZX,Hatchback,Manual,Petrol,2019,171600,1,Maharashtra,No,311850,5,Economy,VeryHigh-Usage,International,Honda|Brio|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Diesel,2019,158600,1,Rajasthan,No,897749,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Diesel|Manual
+Toyota,Fortuner,G+,SUV,Manual,Petrol,2012,36686,1,Telangana,No,571725,12,Economy,Medium-Usage,International,Toyota|Fortuner|G+|SUV|Petrol|Manual
+Nissan,Terrano,XV Premium,SUV,Manual,Diesel,2017,84941,1,Delhi,No,914413,7,Mid-Range,High-Usage,International,Nissan|Terrano|XV Premium|SUV|Diesel|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Diesel,2015,80300,1,Haryana,No,289275,9,Budget,High-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Automatic,Petrol,2022,67051,1,Tamil Nadu,No,1250607,2,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Petrol|Automatic
+Maruti Suzuki,WagonR,L,Hatchback,Automatic,CNG,2002,171766,3,West Bengal,No,238981,22,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|CNG|Automatic
+MG,Astor,Sharp,SUV,Manual,Petrol,2021,82538,1,Bihar,No,694260,3,Mid-Range,High-Usage,International,MG|Astor|Sharp|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Automatic,Petrol,2020,88315,2,Gujarat,No,277912,4,Budget,High-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Automatic
+Maruti Suzuki,Alto,L,Hatchback,Manual,Petrol,2003,153183,2,Maharashtra,No,268329,21,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Petrol|Manual
+Hyundai,Grand i10,Era,Hatchback,Manual,Petrol,2020,62997,2,Tamil Nadu,No,505296,4,Economy,Medium-Usage,International,Hyundai|Grand i10|Era|Hatchback|Petrol|Manual
+Maruti Suzuki,S-Presso,V,Hatchback,Automatic,Diesel,2021,88648,1,Maharashtra,No,2000130,3,Luxury,High-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Diesel|Automatic
+Volkswagen,Vento,Trendline,Sedan,Manual,Petrol,2012,60469,1,Maharashtra,No,850055,12,Mid-Range,Medium-Usage,International,Volkswagen|Vento|Trendline|Sedan|Petrol|Manual
+Honda,WR-V,S,SUV,Manual,CNG,2020,87053,2,Gujarat,No,1008065,4,Premium,High-Usage,International,Honda|WR-V|S|SUV|CNG|Manual
+Hyundai,Verna,Base,Sedan,Manual,Petrol,2013,61470,1,Punjab,No,129553,11,Budget,Medium-Usage,International,Hyundai|Verna|Base|Sedan|Petrol|Manual
+Hyundai,i20,SX(O),Hatchback,Manual,Petrol,2019,176393,1,Maharashtra,No,519750,5,Economy,VeryHigh-Usage,International,Hyundai|i20|SX(O)|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Diesel,2015,134642,1,Maharashtra,No,346500,9,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Diesel|Manual
+Honda,City,S,Sedan,Manual,Diesel,2006,67493,1,Maharashtra,No,300019,18,Economy,Medium-Usage,International,Honda|City|S|Sedan|Diesel|Manual
+Hyundai,Grand i10,SX(O),Hatchback,Manual,Petrol,2022,24010,1,Tamil Nadu,No,1650000,2,Luxury,Low-Usage,International,Hyundai|Grand i10|SX(O)|Hatchback|Petrol|Manual
+Honda,Jazz,E,Sedan,Manual,Petrol,2014,86969,2,Jammu & Kashmir,No,152009,10,Budget,High-Usage,International,Honda|Jazz|E|Sedan|Petrol|Manual
+Toyota,Urban Cruiser,G+,SUV,Automatic,Petrol,2022,96445,1,Madhya Pradesh,No,1431911,2,Premium,High-Usage,International,Toyota|Urban Cruiser|G+|SUV|Petrol|Automatic
+Ford,Endeavour,Ambiente,SUV,Manual,Diesel,2017,143706,1,Rajasthan,No,628425,7,Mid-Range,VeryHigh-Usage,International,Ford|Endeavour|Ambiente|SUV|Diesel|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,Diesel,2009,131503,2,Tamil Nadu,Yes,599793,15,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Diesel|Manual
+Ford,Endeavour,Trend+,SUV,Automatic,Petrol,2009,141572,2,Telangana,No,184476,15,Budget,VeryHigh-Usage,International,Ford|Endeavour|Trend+|SUV|Petrol|Automatic
+Maruti Suzuki,Dzire,V,Sedan,Manual,Diesel,2019,142971,1,Delhi,No,274312,5,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Diesel,2020,106680,2,Madhya Pradesh,No,1151172,4,Premium,High-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Diesel|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,CNG,2017,92217,2,Gujarat,No,302419,7,Economy,High-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|CNG|Manual
+Maruti Suzuki,WagonR,ZX,Hatchback,Manual,Diesel,2023,59162,2,Gujarat,No,363813,1,Economy,Medium-Usage,Indian,Maruti Suzuki|WagonR|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,CNG,2022,54477,1,Punjab,No,1271983,2,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|CNG|Manual
+Tata,Nexon,XZA+,SUV,Manual,Diesel,2018,156536,1,Delhi,No,970200,6,Mid-Range,VeryHigh-Usage,Indian,Tata|Nexon|XZA+|SUV|Diesel|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Petrol,2021,115612,1,Delhi,No,1650000,3,Luxury,High-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Petrol|Manual
+MG,Hector,Savvy,SUV,Manual,Petrol,2019,88271,1,Rajasthan,No,303738,5,Economy,High-Usage,International,MG|Hector|Savvy|SUV|Petrol|Manual
+Honda,Jazz,VX,Sedan,Manual,Petrol,2018,49530,2,Gujarat,Yes,726545,6,Mid-Range,Medium-Usage,International,Honda|Jazz|VX|Sedan|Petrol|Manual
+Hyundai,Aura,Sportz,Sedan,Manual,Petrol,2023,133698,1,Telangana,No,940500,1,Mid-Range,VeryHigh-Usage,International,Hyundai|Aura|Sportz|Sedan|Petrol|Manual
+Toyota,Fortuner,G+,SUV,Manual,Diesel,2014,179809,3,Rajasthan,No,432042,10,Economy,VeryHigh-Usage,International,Toyota|Fortuner|G+|SUV|Diesel|Manual
+Renault,Duster,RXL,SUV,Manual,Petrol,2022,158342,1,West Bengal,No,866250,2,Mid-Range,VeryHigh-Usage,International,Renault|Duster|RXL|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,Diesel,2020,157020,1,Gujarat,No,779625,4,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Diesel|Manual
+Toyota,Fortuner,V,SUV,Manual,Petrol,2012,59167,1,Madhya Pradesh,No,477303,12,Economy,Medium-Usage,International,Toyota|Fortuner|V|SUV|Petrol|Manual
+Mahindra,Scorpio,W8,SUV,Automatic,CNG,2003,31498,1,Uttar Pradesh,No,1146626,21,Premium,Medium-Usage,Indian,Mahindra|Scorpio|W8|SUV|CNG|Automatic
+Tata,Tigor,XZA+,Sedan,Manual,Petrol,2020,132005,2,Punjab,No,655215,4,Mid-Range,VeryHigh-Usage,Indian,Tata|Tigor|XZA+|Sedan|Petrol|Manual
+Honda,City,ZX,Sedan,Manual,CNG,2003,67261,2,Punjab,No,272933,21,Budget,Medium-Usage,International,Honda|City|ZX|Sedan|CNG|Manual
+Hyundai,Verna,Magna,Sedan,Manual,Petrol,2013,17211,2,Maharashtra,No,758670,11,Mid-Range,Low-Usage,International,Hyundai|Verna|Magna|Sedan|Petrol|Manual
+Tata,Tiago,XM,Hatchback,Manual,Petrol,2023,16370,1,Karnataka,No,1100000,1,Premium,Low-Usage,Indian,Tata|Tiago|XM|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Manual,Petrol,2001,141445,3,Odisha,No,366795,23,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Petrol|Manual
+Hyundai,Verna,Magna,Sedan,Manual,Petrol,2010,164500,2,Jharkhand,No,556932,14,Economy,VeryHigh-Usage,International,Hyundai|Verna|Magna|Sedan|Petrol|Manual
+Toyota,Urban Cruiser,G+,SUV,Manual,Petrol,2021,74199,1,West Bengal,No,1105335,3,Premium,Medium-Usage,International,Toyota|Urban Cruiser|G+|SUV|Petrol|Manual
+Hyundai,Creta,SX(O),SUV,Manual,Petrol,2020,165944,1,Uttar Pradesh,No,523687,4,Economy,VeryHigh-Usage,International,Hyundai|Creta|SX(O)|SUV|Petrol|Manual
+Maruti Suzuki,Swift,Base,Sedan,Manual,Petrol,2020,168380,2,Maharashtra,No,620730,4,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Petrol|Manual
+Jaguar,F-Pace,Portfolio,Luxury,Automatic,Diesel,2023,146394,1,Maharashtra,Yes,268550,1,Budget,VeryHigh-Usage,International,Jaguar|F-Pace|Portfolio|Luxury|Diesel|Automatic
+Maruti Suzuki,Swift,L,Sedan,Manual,Petrol,2023,95057,2,Karnataka,No,460829,1,Economy,High-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Diesel,2016,10456,2,Maharashtra,No,951350,8,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Diesel|Manual
+Maruti Suzuki,Celerio,L,Hatchback,Automatic,Diesel,2015,56977,1,Tamil Nadu,No,1202604,9,Premium,Medium-Usage,Indian,Maruti Suzuki|Celerio|L|Hatchback|Diesel|Automatic
+Kia,Carens,HTX+,MPV,Manual,CNG,2023,67668,1,Maharashtra,No,1363725,1,Premium,Medium-Usage,International,Kia|Carens|HTX+|MPV|CNG|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Diesel,2011,145519,2,Karnataka,No,737427,13,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Diesel|Manual
+Volkswagen,Vento,Highline,Sedan,Manual,Diesel,2022,111204,1,West Bengal,No,1018875,2,Premium,High-Usage,International,Volkswagen|Vento|Highline|Sedan|Diesel|Manual
+Hyundai,Venue,Era,SUV,Automatic,Petrol,2019,21479,1,Rajasthan,No,1305727,5,Premium,Low-Usage,International,Hyundai|Venue|Era|SUV|Petrol|Automatic
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,CNG,2020,29887,1,Chandigarh,No,992750,4,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|CNG|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,Petrol,2021,118226,2,Tamil Nadu,No,914760,3,Mid-Range,High-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Automatic,Diesel,2016,153373,1,Maharashtra,No,1303533,8,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Diesel|Automatic
+Hyundai,Aura,SX,Sedan,Manual,Petrol,2020,156631,1,Telangana,No,391875,4,Economy,VeryHigh-Usage,International,Hyundai|Aura|SX|Sedan|Petrol|Manual
+Mahindra,XUV500,W10,SUV,Manual,CNG,2018,90757,2,Delhi,No,705645,6,Mid-Range,High-Usage,Indian,Mahindra|XUV500|W10|SUV|CNG|Manual
+Maruti Suzuki,Swift,L,Sedan,Automatic,Petrol,2011,88730,2,Kerala,No,401306,13,Economy,High-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Automatic
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Diesel,2019,118029,1,Maharashtra,Yes,722616,5,Mid-Range,High-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Diesel|Manual
+Hyundai,Venue,Era,SUV,Manual,Diesel,2021,87279,2,Telangana,No,884268,3,Mid-Range,High-Usage,International,Hyundai|Venue|Era|SUV|Diesel|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Diesel,2015,105865,1,Karnataka,No,1097250,9,Premium,High-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Diesel|Manual
+Honda,WR-V,VX,SUV,Manual,Diesel,2019,128544,2,Delhi,No,160083,5,Budget,VeryHigh-Usage,International,Honda|WR-V|VX|SUV|Diesel|Manual
+Hyundai,Grand i10,Sportz,Hatchback,Manual,Petrol,2022,54641,2,Maharashtra,No,1010592,2,Premium,Medium-Usage,International,Hyundai|Grand i10|Sportz|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Petrol,2018,38685,2,Telangana,No,1084160,6,Premium,Medium-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Petrol|Manual
+Honda,Jazz,V,Sedan,Manual,Petrol,2016,106041,2,Delhi,No,434511,8,Economy,High-Usage,International,Honda|Jazz|V|Sedan|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,CNG,2022,121054,2,Gujarat,No,434511,2,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|CNG|Manual
+Toyota,Etios,E,Sedan,Manual,Petrol,2010,26402,2,Delhi,No,1011560,14,Premium,Low-Usage,International,Toyota|Etios|E|Sedan|Petrol|Manual
+Tata,Tiago,XM,Hatchback,Manual,Diesel,2017,47870,1,Delhi,No,1463000,7,Premium,Medium-Usage,Indian,Tata|Tiago|XM|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,Petrol,2023,89924,1,Tamil Nadu,No,1860408,1,Luxury,High-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,L,Sedan,Manual,CNG,2019,112005,1,Telangana,No,900622,5,Mid-Range,High-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|CNG|Manual
+Mahindra,Scorpio,W6,SUV,Manual,Diesel,2006,44098,1,Rajasthan,No,713212,18,Mid-Range,Medium-Usage,Indian,Mahindra|Scorpio|W6|SUV|Diesel|Manual
+Hyundai,i10,Base,Hatchback,Manual,Diesel,2013,105829,2,Delhi,No,439230,11,Economy,High-Usage,International,Hyundai|i10|Base|Hatchback|Diesel|Manual
+Tata,Tigor,XZA,Sedan,Manual,Petrol,2018,154348,2,Delhi,No,289674,6,Budget,VeryHigh-Usage,Indian,Tata|Tigor|XZA|Sedan|Petrol|Manual
+Hyundai,Aura,Base,Sedan,Manual,Diesel,2021,115705,2,Maharashtra,No,620730,3,Mid-Range,High-Usage,International,Hyundai|Aura|Base|Sedan|Diesel|Manual
+Maruti Suzuki,Ertiga,L,MPV,Manual,Petrol,2018,168772,1,Telangana,No,997920,6,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|Petrol|Manual
+Renault,Duster,RXZ,SUV,Manual,Diesel,2014,23313,1,Tamil Nadu,No,571725,10,Economy,Low-Usage,International,Renault|Duster|RXZ|SUV|Diesel|Manual
+Ford,Figo,Titanium+,Sedan,Manual,Diesel,2014,77157,2,Delhi,No,528034,10,Economy,High-Usage,International,Ford|Figo|Titanium+|Sedan|Diesel|Manual
+Hyundai,i10,SX,Hatchback,Manual,Diesel,2009,87026,2,Gujarat,No,880057,15,Mid-Range,High-Usage,International,Hyundai|i10|SX|Hatchback|Diesel|Manual
+Hyundai,i10,Asta,Hatchback,Manual,Petrol,2010,54734,1,Kerala,No,727320,14,Mid-Range,Medium-Usage,International,Hyundai|i10|Asta|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,L,Hatchback,Manual,Petrol,2006,159038,3,Punjab,No,253935,18,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Petrol|Manual
+Toyota,Etios,ZX,Sedan,Manual,Petrol,2018,27796,1,Karnataka,No,1106028,6,Premium,Low-Usage,International,Toyota|Etios|ZX|Sedan|Petrol|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Diesel,2006,145805,2,Telangana,No,319440,18,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Diesel|Manual
+Ford,Figo,Trend+,Sedan,Manual,Petrol,2013,117467,3,Gujarat,No,387956,11,Economy,High-Usage,International,Ford|Figo|Trend+|Sedan|Petrol|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Diesel,2013,67892,1,Karnataka,No,842160,11,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Manual,Diesel,2017,126924,1,Odisha,No,366581,7,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|Diesel|Manual
+Toyota,Urban Cruiser,V,SUV,Manual,Petrol,2021,97001,2,Delhi,No,795841,3,Mid-Range,High-Usage,International,Toyota|Urban Cruiser|V|SUV|Petrol|Manual
+Hyundai,Creta,Asta,SUV,Manual,Petrol,2021,78319,1,Punjab,No,781042,3,Mid-Range,High-Usage,International,Hyundai|Creta|Asta|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Petrol,2020,173841,2,Maharashtra,No,1115136,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Petrol|Manual
+Honda,WR-V,E,SUV,Manual,Petrol,2020,151597,2,Uttar Pradesh,No,987525,4,Mid-Range,VeryHigh-Usage,International,Honda|WR-V|E|SUV|Petrol|Manual
+Maruti Suzuki,Swift,Z,Sedan,Automatic,Petrol,2008,162183,2,West Bengal,No,744824,16,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|Petrol|Automatic
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Diesel,2018,86665,2,Gujarat,No,433291,6,Economy,High-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Diesel|Manual
+Toyota,Fortuner,V,SUV,Manual,Diesel,2013,70451,1,Karnataka,No,221067,11,Budget,Medium-Usage,International,Toyota|Fortuner|V|SUV|Diesel|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Diesel,2021,114448,2,Rajasthan,No,724185,3,Mid-Range,High-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Diesel|Manual
+Hyundai,Venue,Sportz,SUV,Manual,Petrol,2023,35063,1,Maharashtra,No,1039500,1,Premium,Medium-Usage,International,Hyundai|Venue|Sportz|SUV|Petrol|Manual
+Maruti Suzuki,Swift,Base,Sedan,Manual,Diesel,2011,85459,2,Karnataka,Yes,547424,13,Economy,High-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Diesel|Manual
+Toyota,Innova,G+,MPV,Manual,CNG,2005,169446,2,Kerala,No,294846,19,Budget,VeryHigh-Usage,International,Toyota|Innova|G+|MPV|CNG|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Petrol,2019,166532,2,Gujarat,No,863940,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Manual
+Tata,Harrier,XE,SUV,Manual,CNG,2019,50157,2,Tamil Nadu,No,588038,5,Economy,Medium-Usage,Indian,Tata|Harrier|XE|SUV|CNG|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Diesel,2019,168826,1,Karnataka,No,776160,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Diesel|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Diesel,2015,166378,1,Rajasthan,No,900243,9,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Automatic,Diesel,2017,11819,2,Jammu & Kashmir,No,1351812,7,Premium,Low-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Diesel|Automatic
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Petrol,2023,67028,2,Maharashtra,No,926376,1,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Manual
+Ford,EcoSport,Sports,SUV,Manual,Petrol,2015,110158,1,Gujarat,No,242550,9,Budget,High-Usage,International,Ford|EcoSport|Sports|SUV|Petrol|Manual
+Honda,City,V,Sedan,Manual,Petrol,2005,156650,3,Delhi,No,549604,19,Economy,VeryHigh-Usage,International,Honda|City|V|Sedan|Petrol|Manual
+Ford,Endeavour,Titanium+,SUV,Manual,Diesel,2014,169310,2,Gujarat,No,209632,10,Budget,VeryHigh-Usage,International,Ford|Endeavour|Titanium+|SUV|Diesel|Manual
+Hyundai,i10,Asta,Hatchback,Manual,Diesel,2013,154394,3,Gujarat,No,408375,11,Economy,VeryHigh-Usage,International,Hyundai|i10|Asta|Hatchback|Diesel|Manual
+Hyundai,i10,Sportz,Hatchback,Automatic,Petrol,2008,112774,2,Karnataka,No,570999,16,Economy,High-Usage,International,Hyundai|i10|Sportz|Hatchback|Petrol|Automatic
+Tata,Tigor,XM,Sedan,Automatic,CNG,2021,120498,1,Andhra Pradesh,No,353667,3,Economy,VeryHigh-Usage,Indian,Tata|Tigor|XM|Sedan|CNG|Automatic
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Petrol,2023,159129,1,Rajasthan,No,783750,1,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Petrol|Manual
+Mahindra,Scorpio,W4,SUV,Manual,Petrol,2017,22216,1,Rajasthan,No,488774,7,Economy,Low-Usage,Indian,Mahindra|Scorpio|W4|SUV|Petrol|Manual
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Petrol,2021,178690,1,Delhi,No,1645875,3,Luxury,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Petrol|Manual
+Hyundai,Venue,Sportz,SUV,Manual,Diesel,2023,163999,1,Uttar Pradesh,No,448875,1,Economy,VeryHigh-Usage,International,Hyundai|Venue|Sportz|SUV|Diesel|Manual
+Volkswagen,Taigun,Highline,SUV,Automatic,CNG,2023,123770,2,Telangana,No,1194905,1,Premium,VeryHigh-Usage,International,Volkswagen|Taigun|Highline|SUV|CNG|Automatic
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Diesel,2020,97666,2,Delhi,No,363813,4,Economy,High-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Diesel|Manual
+Hyundai,Grand i10,SX,Hatchback,Manual,Petrol,2019,69186,1,Delhi,No,1004850,5,Premium,Medium-Usage,International,Hyundai|Grand i10|SX|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,L,Sedan,Manual,Petrol,2022,56468,1,Gujarat,No,698227,2,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,Petrol,2020,150087,2,Delhi,No,1295910,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Manual
+Hyundai,Venue,Magna,SUV,Manual,Petrol,2021,82731,1,Madhya Pradesh,No,607477,3,Mid-Range,High-Usage,International,Hyundai|Venue|Magna|SUV|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Petrol,2016,117047,2,Karnataka,No,987940,8,Mid-Range,High-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Petrol|Manual
+Hyundai,Verna,Asta,Sedan,Automatic,Petrol,2021,17156,1,Kerala,No,1389850,3,Premium,Low-Usage,International,Hyundai|Verna|Asta|Sedan|Petrol|Automatic
+Mahindra,TUV300,AX5,SUV,Automatic,Petrol,2018,173419,1,Tamil Nadu,No,1067220,6,Premium,VeryHigh-Usage,Indian,Mahindra|TUV300|AX5|SUV|Petrol|Automatic
+Hyundai,Grand i10,Era,Hatchback,Automatic,Petrol,2019,56745,2,Bihar,No,952061,5,Mid-Range,Medium-Usage,International,Hyundai|Grand i10|Era|Hatchback|Petrol|Automatic
+Maruti Suzuki,Celerio,ZX,Hatchback,Automatic,CNG,2020,150125,2,West Bengal,No,1147109,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|CNG|Automatic
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Diesel,2020,10086,1,Uttar Pradesh,No,1128600,4,Premium,Low-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Diesel|Manual
+Jaguar,F-Pace,Pure,Luxury,Manual,CNG,2017,23878,2,Gujarat,No,495664,7,Economy,Low-Usage,International,Jaguar|F-Pace|Pure|Luxury|CNG|Manual
+Hyundai,Grand i10,Base,Hatchback,Manual,Petrol,2013,40737,2,Gujarat,No,479160,11,Economy,Medium-Usage,International,Hyundai|Grand i10|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Petrol,2017,23990,1,Delhi,No,693000,7,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Petrol|Manual
+Nissan,Terrano,XV Premium (O),SUV,Manual,CNG,2015,70826,1,Rajasthan,No,981076,9,Mid-Range,Medium-Usage,International,Nissan|Terrano|XV Premium (O)|SUV|CNG|Manual
+Tata,Harrier,XM,SUV,Manual,Diesel,2020,179658,2,Assam,No,1119195,4,Premium,VeryHigh-Usage,Indian,Tata|Harrier|XM|SUV|Diesel|Manual
+Maruti Suzuki,Alto,V,Hatchback,Manual,Diesel,2010,94016,2,Maharashtra,No,231594,14,Budget,High-Usage,Indian,Maruti Suzuki|Alto|V|Hatchback|Diesel|Manual
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Petrol,2018,62291,2,Delhi,Yes,184981,6,Budget,Medium-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,L,Hatchback,Manual,Diesel,2004,173948,2,Maharashtra,No,383328,20,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Diesel|Manual
+Hyundai,Aura,SX,Sedan,Manual,Diesel,2023,11337,1,Telangana,No,313500,1,Economy,Low-Usage,International,Hyundai|Aura|SX|Sedan|Diesel|Manual
+Mahindra,Scorpio,AX5,SUV,Manual,Petrol,2012,178928,3,Karnataka,No,500259,12,Economy,VeryHigh-Usage,Indian,Mahindra|Scorpio|AX5|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Petrol,2019,165266,1,Karnataka,No,635250,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Petrol|Manual
+Honda,Amaze,VX,Sedan,Manual,Petrol,2015,149547,1,Karnataka,No,1042387,9,Premium,VeryHigh-Usage,International,Honda|Amaze|VX|Sedan|Petrol|Manual
+Ford,Aspire,Trend,Sedan,Manual,Petrol,2018,111033,1,Tamil Nadu,Yes,458419,6,Economy,High-Usage,International,Ford|Aspire|Trend|Sedan|Petrol|Manual
+Ford,Aspire,Titanium+,Sedan,Manual,Petrol,2017,163906,1,Karnataka,No,877800,7,Mid-Range,VeryHigh-Usage,International,Ford|Aspire|Titanium+|Sedan|Petrol|Manual
+Maruti Suzuki,Alto,V,Hatchback,Manual,Petrol,2010,53493,1,West Bengal,No,526350,14,Economy,Medium-Usage,Indian,Maruti Suzuki|Alto|V|Hatchback|Petrol|Manual
+Honda,City,S,Sedan,Manual,Hybrid,2003,114685,3,Tamil Nadu,No,305515,21,Economy,High-Usage,International,Honda|City|S|Sedan|Hybrid|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Automatic,Petrol,2021,168454,1,Delhi,No,837985,3,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Automatic
+Ford,Figo,Sports,Sedan,Manual,Petrol,2013,176114,2,Maharashtra,No,417268,11,Economy,VeryHigh-Usage,International,Ford|Figo|Sports|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,L,MPV,Manual,Petrol,2019,12922,2,Jharkhand,Yes,375406,5,Economy,Low-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|Petrol|Manual
+Honda,WR-V,S,SUV,Manual,Diesel,2022,18813,1,Delhi,No,924000,2,Mid-Range,Low-Usage,International,Honda|WR-V|S|SUV|Diesel|Manual
+Hyundai,i20,Base,Hatchback,Manual,Electric,2013,82180,3,Maharashtra,No,347391,11,Economy,High-Usage,International,Hyundai|i20|Base|Hatchback|Electric|Manual
+Honda,Brio,VX,Hatchback,Manual,Hybrid,2019,22686,2,Kerala,No,614460,5,Mid-Range,Low-Usage,International,Honda|Brio|VX|Hatchback|Hybrid|Manual
+Hyundai,Grand i10,SX(O),Hatchback,Manual,Diesel,2014,38654,1,Tamil Nadu,No,1149500,10,Premium,Medium-Usage,International,Hyundai|Grand i10|SX(O)|Hatchback|Diesel|Manual
+Mahindra,TUV300,AX7,SUV,Automatic,Diesel,2019,32001,1,North East,No,384037,5,Economy,Medium-Usage,Indian,Mahindra|TUV300|AX7|SUV|Diesel|Automatic
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,Diesel,2019,45427,2,Delhi,No,1170892,5,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,Petrol,2021,169352,1,Maharashtra,No,577500,3,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Manual
+Ford,Aspire,Ambiente,Sedan,Manual,Petrol,2016,112907,1,Maharashtra,No,493762,8,Economy,High-Usage,International,Ford|Aspire|Ambiente|Sedan|Petrol|Manual
+Toyota,Glanza,E,Hatchback,Manual,Diesel,2022,94234,1,Maharashtra,No,1052700,2,Premium,High-Usage,International,Toyota|Glanza|E|Hatchback|Diesel|Manual
+Honda,Amaze,ZX,Sedan,Automatic,Petrol,2022,52025,2,Tamil Nadu,No,1140554,2,Premium,Medium-Usage,International,Honda|Amaze|ZX|Sedan|Petrol|Automatic
+BMW,5 Series,Sport,Luxury,Manual,Petrol,2001,115504,3,Maharashtra,No,224606,23,Budget,High-Usage,International,BMW|5 Series|Sport|Luxury|Petrol|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,CNG,2007,179525,3,Karnataka,No,577084,17,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|CNG|Manual
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Diesel,2017,91219,2,Delhi,Yes,283442,7,Budget,High-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Diesel|Manual
+Ford,Figo,Titanium+,Sedan,Manual,Petrol,2014,117242,2,Goa,No,589693,10,Economy,High-Usage,International,Ford|Figo|Titanium+|Sedan|Petrol|Manual
+Nissan,Sunny,XE,Sedan,Manual,CNG,2016,122205,1,Andhra Pradesh,No,315085,8,Economy,VeryHigh-Usage,International,Nissan|Sunny|XE|Sedan|CNG|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Petrol,2020,139685,1,Rajasthan,No,1271812,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,V,Sedan,Manual,Diesel,2019,120980,2,Maharashtra,Yes,506466,5,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|V|Sedan|Diesel|Manual
+Chevrolet,Beat,LTZ,Hatchback,Automatic,Diesel,2017,167090,2,Kerala,Yes,529262,7,Economy,VeryHigh-Usage,International,Chevrolet|Beat|LTZ|Hatchback|Diesel|Automatic
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Diesel,2015,116941,1,Karnataka,No,808500,9,Mid-Range,High-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Diesel|Manual
+Tata,Altroz,XT,Hatchback,Automatic,CNG,2022,177342,2,Gujarat,No,303468,2,Economy,VeryHigh-Usage,Indian,Tata|Altroz|XT|Hatchback|CNG|Automatic
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,CNG,2019,148419,2,Rajasthan,Yes,180631,5,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|CNG|Manual
+Honda,Brio,VX,Hatchback,Manual,Petrol,2019,132715,1,Maharashtra,No,231000,5,Budget,VeryHigh-Usage,International,Honda|Brio|VX|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,L,Hatchback,Manual,CNG,2017,135726,1,Telangana,No,895356,7,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|CNG|Manual
+Jaguar,XE,Prestige,Sedan,Manual,Petrol,2016,101663,2,Bihar,No,458650,8,Economy,High-Usage,International,Jaguar|XE|Prestige|Sedan|Petrol|Manual
+Honda,WR-V,S,SUV,Automatic,Diesel,2021,115980,2,Maharashtra,Yes,238548,3,Budget,High-Usage,International,Honda|WR-V|S|SUV|Diesel|Automatic
+Tata,Tiago,XE,Hatchback,Manual,Diesel,2021,64923,2,Punjab,No,1163712,3,Premium,Medium-Usage,Indian,Tata|Tiago|XE|Hatchback|Diesel|Manual
+Mahindra,TUV300,W8(O),SUV,Manual,Petrol,2017,59045,1,Kerala,No,425234,7,Economy,Medium-Usage,Indian,Mahindra|TUV300|W8(O)|SUV|Petrol|Manual
+Honda,City,VX,Sedan,Manual,Petrol,2021,142155,1,Delhi,Yes,193449,3,Budget,VeryHigh-Usage,International,Honda|City|VX|Sedan|Petrol|Manual
+Toyota,Innova,V,MPV,Automatic,Petrol,2020,104595,1,Maharashtra,Yes,616275,4,Mid-Range,High-Usage,International,Toyota|Innova|V|MPV|Petrol|Automatic
+Skoda,Kushaq,Ambition,SUV,Manual,Diesel,2022,86115,2,Andhra Pradesh,No,1221897,2,Premium,High-Usage,International,Skoda|Kushaq|Ambition|SUV|Diesel|Manual
+Mahindra,Thar,AX3,SUV,Automatic,Electric,2010,114986,2,Punjab,No,131439,14,Budget,High-Usage,Indian,Mahindra|Thar|AX3|SUV|Electric|Automatic
+Skoda,Octavia,Active,Sedan,Manual,Diesel,2003,68837,1,Rajasthan,No,647769,21,Mid-Range,Medium-Usage,International,Skoda|Octavia|Active|Sedan|Diesel|Manual
+Tata,Nexon,XZA+,SUV,Manual,Diesel,2020,146250,1,North East,No,822937,4,Mid-Range,VeryHigh-Usage,Indian,Tata|Nexon|XZA+|SUV|Diesel|Manual
+Hyundai,Venue,Magna,SUV,Manual,CNG,2023,78187,1,Maharashtra,No,572764,1,Economy,High-Usage,International,Hyundai|Venue|Magna|SUV|CNG|Manual
+Honda,City,S,Sedan,Manual,Petrol,2012,158787,2,Maharashtra,No,151734,12,Budget,VeryHigh-Usage,International,Honda|City|S|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Diesel,2013,114296,3,Delhi,No,581934,11,Economy,High-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Diesel|Manual
+Hyundai,i10,Magna,Hatchback,Manual,CNG,2009,45977,1,Gujarat,No,344850,15,Economy,Medium-Usage,International,Hyundai|i10|Magna|Hatchback|CNG|Manual
+Renault,Duster,RXL,SUV,Manual,Petrol,2015,128139,2,Delhi,No,373527,9,Economy,VeryHigh-Usage,International,Renault|Duster|RXL|SUV|Petrol|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Automatic,Petrol,2019,178419,1,Telangana,No,867116,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|Petrol|Automatic
+Toyota,Etios,E,Sedan,Manual,Petrol,2018,50211,2,West Bengal,No,1064069,6,Premium,Medium-Usage,International,Toyota|Etios|E|Sedan|Petrol|Manual
+Hyundai,Venue,Sportz,SUV,Manual,Petrol,2022,70683,1,West Bengal,No,1004850,2,Premium,Medium-Usage,International,Hyundai|Venue|Sportz|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Diesel,2017,70531,1,Maharashtra,No,267960,7,Budget,Medium-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Petrol,2011,41494,1,Delhi,Yes,608059,13,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Petrol|Manual
+Ford,Figo,Titanium,Sedan,Manual,Diesel,2014,177761,2,Delhi,Yes,446903,10,Economy,VeryHigh-Usage,International,Ford|Figo|Titanium|Sedan|Diesel|Manual
+Kia,Sonet,HTK+,SUV,Automatic,CNG,2021,67678,2,Goa,No,1436493,3,Premium,Medium-Usage,International,Kia|Sonet|HTK+|SUV|CNG|Automatic
+Toyota,Innova,ZX,MPV,Manual,Petrol,2023,59478,2,West Bengal,No,1091439,1,Premium,Medium-Usage,International,Toyota|Innova|ZX|MPV|Petrol|Manual
+Toyota,Glanza,G,Hatchback,Manual,Petrol,2020,87925,2,Jharkhand,No,727320,4,Mid-Range,High-Usage,International,Toyota|Glanza|G|Hatchback|Petrol|Manual
+Honda,Brio,S,Hatchback,Automatic,Petrol,2014,73882,1,Karnataka,No,1157970,10,Premium,Medium-Usage,International,Honda|Brio|S|Hatchback|Petrol|Automatic
+Toyota,Fortuner,E,SUV,Manual,Electric,2018,79267,1,Odisha,No,1002337,6,Premium,High-Usage,International,Toyota|Fortuner|E|SUV|Electric|Manual
+Hyundai,i10,SX,Hatchback,Manual,Petrol,2013,177279,2,Tamil Nadu,No,239580,11,Budget,VeryHigh-Usage,International,Hyundai|i10|SX|Hatchback|Petrol|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Electric,2020,105549,1,Rajasthan,No,526680,4,Economy,High-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Electric|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Manual,Diesel,2023,17080,1,Tamil Nadu,Yes,1079715,1,Premium,Low-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Automatic,CNG,2019,70786,2,Maharashtra,Yes,851359,5,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|CNG|Automatic
+Honda,Brio,V,Hatchback,Manual,Diesel,2013,77707,2,Chandigarh,No,600039,11,Mid-Range,High-Usage,International,Honda|Brio|V|Hatchback|Diesel|Manual
+Honda,Jazz,V,Sedan,Manual,Petrol,2015,88244,2,Delhi,No,616040,9,Mid-Range,High-Usage,International,Honda|Jazz|V|Sedan|Petrol|Manual
+Maruti Suzuki,Alto,ZX,Hatchback,Automatic,Petrol,2023,36006,1,Karnataka,No,2090880,1,Luxury,Medium-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Petrol|Automatic
+Mahindra,Thar,W8,SUV,Manual,Petrol,2011,44691,1,Rajasthan,No,548625,13,Economy,Medium-Usage,Indian,Mahindra|Thar|W8|SUV|Petrol|Manual
+Mahindra,Thar,W8,SUV,Automatic,Petrol,2016,30032,1,Delhi,No,1600830,8,Luxury,Medium-Usage,Indian,Mahindra|Thar|W8|SUV|Petrol|Automatic
+Hyundai,i10,SX(O),Hatchback,Manual,Petrol,2012,143018,3,Kerala,No,529031,12,Economy,VeryHigh-Usage,International,Hyundai|i10|SX(O)|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,L,Sedan,Automatic,Petrol,2017,151151,1,Maharashtra,No,579348,7,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Automatic
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Petrol,2021,75885,2,Delhi,No,926376,3,Mid-Range,High-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Petrol|Manual
+MG,Astor,Savvy,SUV,Manual,Diesel,2021,47411,2,Bihar,No,1580040,3,Luxury,Medium-Usage,International,MG|Astor|Savvy|SUV|Diesel|Manual
+Tata,Altroz,XZ,Hatchback,Manual,Petrol,2022,94308,1,Kerala,No,495900,2,Economy,High-Usage,Indian,Tata|Altroz|XZ|Hatchback|Petrol|Manual
+Honda,Amaze,VX,Sedan,Manual,Petrol,2013,159539,2,Delhi,No,493135,11,Economy,VeryHigh-Usage,International,Honda|Amaze|VX|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Petrol,2017,172916,1,Rajasthan,No,852862,7,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Petrol|Manual
+Nissan,Sunny,XV Premium,Sedan,Manual,Petrol,2020,168248,1,Karnataka,No,1097250,4,Premium,VeryHigh-Usage,International,Nissan|Sunny|XV Premium|Sedan|Petrol|Manual
+Maruti Suzuki,Swift,V,Sedan,Automatic,Petrol,2014,18482,1,Kerala,No,273006,10,Budget,Low-Usage,Indian,Maruti Suzuki|Swift|V|Sedan|Petrol|Automatic
+Maruti Suzuki,Swift,L,Sedan,Manual,CNG,2012,148288,2,Delhi,No,415144,12,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|CNG|Manual
+Honda,City,E,Sedan,Automatic,Diesel,2023,24816,1,Delhi,No,1149500,1,Premium,Low-Usage,International,Honda|City|E|Sedan|Diesel|Automatic
+Hyundai,i10,Sportz,Hatchback,Manual,Petrol,2010,125677,3,Haryana,Yes,443993,14,Economy,VeryHigh-Usage,International,Hyundai|i10|Sportz|Hatchback|Petrol|Manual
+Honda,City,S,Sedan,Manual,Diesel,2020,72701,1,Kerala,No,1099245,4,Premium,Medium-Usage,International,Honda|City|S|Sedan|Diesel|Manual
+Hyundai,i10,SX,Hatchback,Manual,Diesel,2013,152705,2,Karnataka,No,159720,11,Budget,VeryHigh-Usage,International,Hyundai|i10|SX|Hatchback|Diesel|Manual
+Hyundai,Creta,Era,SUV,Automatic,CNG,2021,31406,1,Delhi,No,482790,3,Economy,Medium-Usage,International,Hyundai|Creta|Era|SUV|CNG|Automatic
+Maruti Suzuki,Ertiga,Z,MPV,Automatic,Petrol,2015,105774,1,Telangana,No,1133921,9,Premium,High-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Petrol|Automatic
+Hyundai,Aura,Magna,Sedan,Manual,Petrol,2020,135098,1,Karnataka,No,1489125,4,Premium,VeryHigh-Usage,International,Hyundai|Aura|Magna|Sedan|Petrol|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Diesel,2020,77632,2,Karnataka,No,1455252,4,Premium,High-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Manual,Diesel,2017,14603,1,Maharashtra,No,748440,7,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Automatic,Diesel,2022,96401,2,Madhya Pradesh,No,1520098,2,Luxury,High-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Diesel|Automatic
+Hyundai,Venue,Era,SUV,Manual,Petrol,2021,45919,2,Maharashtra,No,1727880,3,Luxury,Medium-Usage,International,Hyundai|Venue|Era|SUV|Petrol|Manual
+Hyundai,Grand i10,Magna,Hatchback,Manual,Diesel,2023,18153,1,Andhra Pradesh,No,570000,1,Economy,Low-Usage,International,Hyundai|Grand i10|Magna|Hatchback|Diesel|Manual
+Nissan,Micra,XV Premium,Hatchback,Manual,Petrol,2015,152279,1,Maharashtra,No,577500,9,Economy,VeryHigh-Usage,International,Nissan|Micra|XV Premium|Hatchback|Petrol|Manual
+Ford,Figo,Titanium+,Sedan,Automatic,Diesel,2013,135917,2,Maharashtra,No,166907,11,Budget,VeryHigh-Usage,International,Ford|Figo|Titanium+|Sedan|Diesel|Automatic
+Maruti Suzuki,Dzire,L,Sedan,Manual,Diesel,2009,139504,2,Delhi,No,473410,15,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Diesel|Manual
+Maruti Suzuki,Ignis,L,Hatchback,Manual,CNG,2020,69148,2,Uttar Pradesh,No,1260300,4,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|L|Hatchback|CNG|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Automatic,Petrol,2015,117368,1,Delhi,No,195529,9,Budget,High-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Automatic
+Volkswagen,Polo,GT,Hatchback,Manual,Diesel,2016,160573,1,Delhi,No,1039500,8,Premium,VeryHigh-Usage,International,Volkswagen|Polo|GT|Hatchback|Diesel|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Automatic,Petrol,2017,94048,2,Delhi,No,1037541,7,Premium,High-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Petrol|Automatic
+Kia,Seltos,GTX+,SUV,Manual,Petrol,2020,171772,2,Telangana,No,228690,4,Budget,VeryHigh-Usage,International,Kia|Seltos|GTX+|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Petrol,2020,84800,2,Maharashtra,No,757944,4,Mid-Range,High-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Manual
+Mahindra,XUV500,W11,SUV,Manual,Diesel,2018,96298,1,Gujarat,No,281358,6,Budget,High-Usage,Indian,Mahindra|XUV500|W11|SUV|Diesel|Manual
+Ford,EcoSport,Trend+,SUV,Manual,Petrol,2020,17951,1,Rajasthan,No,1097250,4,Premium,Low-Usage,International,Ford|EcoSport|Trend+|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Petrol,2020,146845,2,Karnataka,No,278784,4,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Petrol|Manual
+Hyundai,Creta,Sportz,SUV,Automatic,Petrol,2016,162154,2,West Bengal,No,1173942,8,Premium,VeryHigh-Usage,International,Hyundai|Creta|Sportz|SUV|Petrol|Automatic
+Hyundai,Grand i10,Era,Hatchback,Manual,Diesel,2017,163520,2,Madhya Pradesh,No,570570,7,Economy,VeryHigh-Usage,International,Hyundai|Grand i10|Era|Hatchback|Diesel|Manual
+Tata,Harrier,XZ,SUV,Manual,Petrol,2022,168601,1,Bihar,No,1496250,2,Premium,VeryHigh-Usage,Indian,Tata|Harrier|XZ|SUV|Petrol|Manual
+Honda,Jazz,S,Sedan,Manual,Petrol,2010,26052,2,Gujarat,No,809248,14,Mid-Range,Low-Usage,International,Honda|Jazz|S|Sedan|Petrol|Manual
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,Diesel,2018,156951,2,Delhi,No,987940,6,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Swift,Z,Sedan,Manual,Petrol,2020,102767,1,Telangana,Yes,843752,4,Mid-Range,High-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|Petrol|Manual
+Maruti Suzuki,Swift,ZX,Sedan,Automatic,Petrol,2005,31301,1,Maharashtra,No,1365606,19,Premium,Medium-Usage,Indian,Maruti Suzuki|Swift|ZX|Sedan|Petrol|Automatic
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,CNG,2021,130330,1,Karnataka,No,1279080,3,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|CNG|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Petrol,2015,122906,2,Bihar,No,810560,9,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Diesel,2015,115079,1,Delhi,No,187110,9,Budget,High-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,Swift,L,Sedan,Automatic,Petrol,2020,166590,2,Karnataka,No,1383814,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|Petrol|Automatic
+Kia,Carens,HTX,MPV,Manual,Petrol,2022,175942,2,Maharashtra,No,1089000,2,Premium,VeryHigh-Usage,International,Kia|Carens|HTX|MPV|Petrol|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Diesel,2019,49871,1,Tamil Nadu,No,804650,5,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Diesel|Manual
+Hyundai,i10,Asta,Hatchback,Manual,Diesel,2012,17528,2,Gujarat,Yes,505520,12,Economy,Low-Usage,International,Hyundai|i10|Asta|Hatchback|Diesel|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,CNG,2014,167647,2,Kerala,No,229325,10,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|CNG|Manual
+Toyota,Etios,G,Sedan,Manual,Diesel,2014,86245,3,Madhya Pradesh,Yes,69537,10,Budget,High-Usage,International,Toyota|Etios|G|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Diesel,2020,21821,1,Madhya Pradesh,No,974700,4,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Diesel|Manual
+Toyota,Etios,V,Sedan,Manual,Petrol,2019,96021,2,Other UTs,No,241833,5,Budget,High-Usage,International,Toyota|Etios|V|Sedan|Petrol|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Automatic,Petrol,2020,37300,1,Karnataka,No,2352240,4,Luxury,Medium-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Petrol|Automatic
+Honda,City,ZX,Sedan,Automatic,Petrol,2002,100646,2,West Bengal,No,180259,22,Budget,High-Usage,International,Honda|City|ZX|Sedan|Petrol|Automatic
+Maruti Suzuki,Alto,ZX,Hatchback,Manual,Petrol,2022,156408,1,Karnataka,No,801900,2,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,CNG,2021,57226,2,Telangana,No,240015,3,Budget,Medium-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|CNG|Manual
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Diesel,2020,110473,2,Delhi,No,508200,4,Economy,High-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Diesel|Manual
+Maruti Suzuki,Celerio,V,Hatchback,Manual,Diesel,2015,33179,1,Delhi,No,462000,9,Economy,Medium-Usage,Indian,Maruti Suzuki|Celerio|V|Hatchback|Diesel|Manual
+Chevrolet,Cruze,Base,Sedan,Manual,Petrol,2015,117834,2,Maharashtra,Yes,581446,9,Economy,High-Usage,International,Chevrolet|Cruze|Base|Sedan|Petrol|Manual
+Toyota,Innova,ZX,MPV,Manual,Diesel,2019,111119,2,Delhi,No,439084,5,Economy,High-Usage,International,Toyota|Innova|ZX|MPV|Diesel|Manual
+Tata,Altroz,XZA+,Hatchback,Manual,CNG,2022,14419,1,Himachal Pradesh,No,1173250,2,Premium,Low-Usage,Indian,Tata|Altroz|XZA+|Hatchback|CNG|Manual
+Ford,Endeavour,Ambiente,SUV,Manual,Electric,2006,152529,3,Maharashtra,Yes,333647,18,Economy,VeryHigh-Usage,International,Ford|Endeavour|Ambiente|SUV|Electric|Manual
+Toyota,Fortuner,ZX,SUV,Manual,Diesel,2021,101281,2,Karnataka,No,1234926,3,Premium,High-Usage,International,Toyota|Fortuner|ZX|SUV|Diesel|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Petrol,2008,172013,2,Maharashtra,No,644869,16,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Petrol|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,Hybrid,2013,104666,3,Delhi,No,375194,11,Economy,High-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Hybrid|Manual
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Petrol,2022,21272,1,West Bengal,No,658350,2,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Petrol|Manual
+Jaguar,XE,Portfolio,Sedan,Manual,Petrol,2016,23710,1,Delhi,No,731500,8,Mid-Range,Low-Usage,International,Jaguar|XE|Portfolio|Sedan|Petrol|Manual
+Maruti Suzuki,Ignis,L,Hatchback,Automatic,Hybrid,2019,124352,2,Maharashtra,No,507142,5,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|L|Hatchback|Hybrid|Automatic
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Diesel,2018,97930,2,Karnataka,No,294756,6,Budget,High-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Diesel|Manual
+Hyundai,Aura,Sportz,Sedan,Manual,Petrol,2021,84389,1,Tamil Nadu,No,727320,3,Mid-Range,High-Usage,International,Hyundai|Aura|Sportz|Sedan|Petrol|Manual
+Ford,Endeavour,Titanium+,SUV,Manual,Diesel,2017,69723,1,Maharashtra,No,1125432,7,Premium,Medium-Usage,International,Ford|Endeavour|Titanium+|SUV|Diesel|Manual
+Kia,Seltos,GTX+,SUV,Manual,Petrol,2019,65271,2,Delhi,No,866582,5,Mid-Range,Medium-Usage,International,Kia|Seltos|GTX+|SUV|Petrol|Manual
+Hyundai,Verna,SX(O),Sedan,Manual,Diesel,2020,19560,1,Karnataka,No,627000,4,Mid-Range,Low-Usage,International,Hyundai|Verna|SX(O)|Sedan|Diesel|Manual
+Mahindra,Thar,W10,SUV,Manual,Diesel,2021,123229,1,Delhi,No,1472625,3,Premium,VeryHigh-Usage,Indian,Mahindra|Thar|W10|SUV|Diesel|Manual
+Kia,Seltos,HTK,SUV,Manual,Petrol,2022,33569,1,West Bengal,No,1732500,2,Luxury,Medium-Usage,International,Kia|Seltos|HTK|SUV|Petrol|Manual
+Toyota,Glanza,VX,Hatchback,Manual,Petrol,2022,27667,1,Uttar Pradesh,No,380000,2,Economy,Low-Usage,International,Toyota|Glanza|VX|Hatchback|Petrol|Manual
+Hyundai,Creta,Sportz,SUV,Manual,Petrol,2022,32224,1,Maharashtra,No,1501500,2,Luxury,Medium-Usage,International,Hyundai|Creta|Sportz|SUV|Petrol|Manual
+Maruti Suzuki,Swift,Z,Sedan,Automatic,Petrol,2023,19304,1,Delhi,No,603487,1,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|Petrol|Automatic
+Renault,Duster,RXL,SUV,Manual,CNG,2023,165674,1,Rajasthan,No,1066078,1,Premium,VeryHigh-Usage,International,Renault|Duster|RXL|SUV|CNG|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Manual,Petrol,2020,50685,1,Karnataka,No,703395,4,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Automatic,Petrol,2021,63901,1,Telangana,No,1684320,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Automatic
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Petrol,2014,71228,2,Andhra Pradesh,No,328341,10,Economy,Medium-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Manual
+Mahindra,TUV300,AX7,SUV,Manual,Diesel,2020,41163,1,West Bengal,No,462000,4,Economy,Medium-Usage,Indian,Mahindra|TUV300|AX7|SUV|Diesel|Manual
+Honda,WR-V,VX,SUV,Manual,Diesel,2021,56182,1,Delhi,No,1004850,3,Premium,Medium-Usage,International,Honda|WR-V|VX|SUV|Diesel|Manual
+Honda,Brio,VX,Hatchback,Manual,Petrol,2013,137399,2,Delhi,No,279510,11,Budget,VeryHigh-Usage,International,Honda|Brio|VX|Hatchback|Petrol|Manual
+Skoda,Octavia,Ambition,Sedan,Manual,Diesel,2001,110874,3,Uttarakhand,No,111684,23,Budget,High-Usage,International,Skoda|Octavia|Ambition|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Diesel,2010,120049,2,Gujarat,No,189667,14,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Diesel|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Automatic,Diesel,2015,71919,2,Maharashtra,No,778155,9,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Diesel|Automatic
+Tata,Tigor,XZA,Sedan,Manual,Petrol,2017,72295,1,Karnataka,No,572764,7,Economy,Medium-Usage,Indian,Tata|Tigor|XZA|Sedan|Petrol|Manual
+Tata,Harrier,XT,SUV,Manual,Petrol,2021,138209,1,Madhya Pradesh,Yes,256305,3,Budget,VeryHigh-Usage,Indian,Tata|Harrier|XT|SUV|Petrol|Manual
+Hyundai,i20,Magna,Hatchback,Manual,Diesel,2022,127242,1,Delhi,No,742500,2,Mid-Range,VeryHigh-Usage,International,Hyundai|i20|Magna|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,CNG,2019,108639,1,Uttar Pradesh,No,473812,5,Economy,High-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|CNG|Manual
+Ford,EcoSport,Sports,SUV,Manual,CNG,2015,140436,2,West Bengal,Yes,615753,9,Mid-Range,VeryHigh-Usage,International,Ford|EcoSport|Sports|SUV|CNG|Manual
+Mahindra,TUV300,AX3,SUV,Manual,CNG,2018,63904,1,Telangana,No,1002337,6,Premium,Medium-Usage,Indian,Mahindra|TUV300|AX3|SUV|CNG|Manual
+Ford,EcoSport,Titanium+,SUV,Manual,Petrol,2016,177244,2,Maharashtra,No,160083,8,Budget,VeryHigh-Usage,International,Ford|EcoSport|Titanium+|SUV|Petrol|Manual
+Toyota,Fortuner,G,SUV,Automatic,Petrol,2021,159917,1,Rajasthan,No,1398993,3,Premium,VeryHigh-Usage,International,Toyota|Fortuner|G|SUV|Petrol|Automatic
+Tata,Harrier,XZA+,SUV,Manual,Diesel,2019,142495,1,Telangana,No,667012,5,Mid-Range,VeryHigh-Usage,Indian,Tata|Harrier|XZA+|SUV|Diesel|Manual
+Mahindra,TUV300,W6,SUV,Manual,Petrol,2020,75209,2,Maharashtra,Yes,465160,4,Economy,High-Usage,Indian,Mahindra|TUV300|W6|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Petrol,2022,92764,1,Karnataka,No,1909215,2,Luxury,High-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Petrol|Manual
+Hyundai,i10,SX,Hatchback,Manual,Diesel,2011,114172,3,Maharashtra,No,102093,13,Budget,High-Usage,International,Hyundai|i10|SX|Hatchback|Diesel|Manual
+Ford,Figo,Trend,Sedan,Manual,Petrol,2013,175704,2,Karnataka,No,341401,11,Economy,VeryHigh-Usage,International,Ford|Figo|Trend|Sedan|Petrol|Manual
+Honda,Jazz,VX,Sedan,Manual,Diesel,2020,44686,2,Karnataka,No,551760,4,Economy,Medium-Usage,International,Honda|Jazz|VX|Sedan|Diesel|Manual
+Mahindra,XUV500,W6,SUV,Manual,Petrol,2021,144421,1,Maharashtra,No,866250,3,Mid-Range,VeryHigh-Usage,Indian,Mahindra|XUV500|W6|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,L,MPV,Manual,Petrol,2022,87300,1,Maharashtra,No,1745568,2,Luxury,High-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|Petrol|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Petrol,2011,95070,2,Delhi,No,220014,13,Budget,High-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Petrol|Manual
+Maruti Suzuki,Swift,V,Sedan,Manual,Petrol,2014,119003,3,Andhra Pradesh,Yes,91605,10,Budget,High-Usage,Indian,Maruti Suzuki|Swift|V|Sedan|Petrol|Manual
+Honda,Brio,V,Hatchback,Manual,Electric,2013,142746,3,West Bengal,No,711253,11,Mid-Range,VeryHigh-Usage,International,Honda|Brio|V|Hatchback|Electric|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,Petrol,2012,171739,2,Maharashtra,No,712750,12,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Petrol,2023,24483,1,Maharashtra,No,1760000,1,Luxury,Low-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Petrol|Manual
+Mahindra,TUV300,W11,SUV,Manual,Diesel,2016,175088,1,Gujarat,No,1091475,8,Premium,VeryHigh-Usage,Indian,Mahindra|TUV300|W11|SUV|Diesel|Manual
+Maruti Suzuki,Alto,Z,Hatchback,Automatic,Diesel,2014,38643,1,Karnataka,No,419265,10,Economy,Medium-Usage,Indian,Maruti Suzuki|Alto|Z|Hatchback|Diesel|Automatic
+Hyundai,Venue,Sportz,SUV,Manual,Diesel,2022,60937,1,Tamil Nadu,No,2009700,2,Luxury,Medium-Usage,International,Hyundai|Venue|Sportz|SUV|Diesel|Manual
+Mahindra,XUV500,W8(O),SUV,Manual,Diesel,2018,103933,1,Tamil Nadu,No,242550,6,Budget,High-Usage,Indian,Mahindra|XUV500|W8(O)|SUV|Diesel|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Petrol,2010,171763,2,Kerala,No,163803,14,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Petrol|Manual
+Honda,City,V,Sedan,Manual,Petrol,2003,28307,2,Maharashtra,No,859826,21,Mid-Range,Low-Usage,International,Honda|City|V|Sedan|Petrol|Manual
+Tata,Nexon,XM,SUV,Manual,Diesel,2022,170919,1,Karnataka,No,519750,2,Economy,VeryHigh-Usage,Indian,Tata|Nexon|XM|SUV|Diesel|Manual
+Mahindra,XUV500,AX5,SUV,Manual,Petrol,2014,141396,2,Karnataka,No,167706,10,Budget,VeryHigh-Usage,Indian,Mahindra|XUV500|AX5|SUV|Petrol|Manual
+Toyota,Urban Cruiser,ZX,SUV,Manual,Petrol,2021,79266,2,Gujarat,No,955009,3,Mid-Range,High-Usage,International,Toyota|Urban Cruiser|ZX|SUV|Petrol|Manual
+Mahindra,XUV500,W4,SUV,Manual,Petrol,2019,62292,1,Delhi,Yes,425424,5,Economy,Medium-Usage,Indian,Mahindra|XUV500|W4|SUV|Petrol|Manual
+Hyundai,Grand i10,Base,Hatchback,Manual,Petrol,2020,158618,1,Telangana,No,1072500,4,Premium,VeryHigh-Usage,International,Hyundai|Grand i10|Base|Hatchback|Petrol|Manual
+Hyundai,Verna,SX(O),Sedan,Manual,Petrol,2011,137021,3,Maharashtra,No,581934,13,Economy,VeryHigh-Usage,International,Hyundai|Verna|SX(O)|Sedan|Petrol|Manual
+Hyundai,Verna,Era,Sedan,Manual,Diesel,2021,75101,1,Delhi,No,545490,3,Economy,High-Usage,International,Hyundai|Verna|Era|Sedan|Diesel|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Automatic,Diesel,2023,129487,1,Maharashtra,No,435600,1,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Diesel|Automatic
+Hyundai,i20,Sportz,Hatchback,Manual,Diesel,2015,72765,1,Andhra Pradesh,No,578550,9,Economy,Medium-Usage,International,Hyundai|i20|Sportz|Hatchback|Diesel|Manual
+Toyota,Glanza,E,Hatchback,Manual,Petrol,2019,27788,1,West Bengal,No,1309000,5,Premium,Low-Usage,International,Toyota|Glanza|E|Hatchback|Petrol|Manual
+Volkswagen,Polo,Comfortline,Hatchback,Automatic,Diesel,2016,27274,1,Madhya Pradesh,No,512050,8,Economy,Low-Usage,International,Volkswagen|Polo|Comfortline|Hatchback|Diesel|Automatic
+Mahindra,XUV500,W8(O),SUV,Automatic,Diesel,2016,14812,2,Telangana,No,234788,8,Budget,Low-Usage,Indian,Mahindra|XUV500|W8(O)|SUV|Diesel|Automatic
+Hyundai,Creta,Era,SUV,Manual,Petrol,2017,152799,2,Delhi,No,373527,7,Economy,VeryHigh-Usage,International,Hyundai|Creta|Era|SUV|Petrol|Manual
+Ford,Figo,Ambiente,Sedan,Automatic,Petrol,2014,23371,1,Rajasthan,No,982822,10,Mid-Range,Low-Usage,International,Ford|Figo|Ambiente|Sedan|Petrol|Automatic
+Toyota,Glanza,G,Hatchback,Manual,Petrol,2023,75402,2,Gujarat,No,421080,1,Economy,High-Usage,International,Toyota|Glanza|G|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,V,Hatchback,Manual,CNG,2011,159228,3,Delhi,No,323296,13,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|V|Hatchback|CNG|Manual
+BMW,3 Series,Sport,Luxury,Manual,Petrol,2016,140106,2,Bihar,No,675906,8,Mid-Range,VeryHigh-Usage,International,BMW|3 Series|Sport|Luxury|Petrol|Manual
+Mahindra,XUV500,W11,SUV,Manual,Diesel,2015,73543,1,Telangana,No,1266111,9,Premium,Medium-Usage,Indian,Mahindra|XUV500|W11|SUV|Diesel|Manual
+Ford,Aspire,Titanium+,Sedan,Manual,Petrol,2018,50249,2,Delhi,No,728047,6,Mid-Range,Medium-Usage,International,Ford|Aspire|Titanium+|Sedan|Petrol|Manual
+Range Rover,Velar,HSE,Luxury,Manual,Diesel,2019,84833,1,Karnataka,No,368445,5,Economy,High-Usage,International,Range Rover|Velar|HSE|Luxury|Diesel|Manual
+Maruti Suzuki,Alto,Base,Hatchback,Manual,Petrol,2016,39948,1,Delhi,No,462000,8,Economy,Medium-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Petrol,2021,56533,1,West Bengal,No,1435500,3,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,CNG,2022,93381,1,Karnataka,No,392752,2,Economy,High-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|CNG|Manual
+Honda,Brio,VX,Hatchback,Manual,Petrol,2018,44730,2,Karnataka,No,1355200,6,Premium,Medium-Usage,International,Honda|Brio|VX|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,L,Sedan,Manual,CNG,2023,144724,1,Telangana,No,1072170,1,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|CNG|Manual
+Mahindra,Scorpio,W10,SUV,Manual,Diesel,2006,68136,2,Tamil Nadu,No,875425,18,Mid-Range,Medium-Usage,Indian,Mahindra|Scorpio|W10|SUV|Diesel|Manual
+Hyundai,i10,Magna,Hatchback,Manual,Petrol,2008,162294,3,Karnataka,No,136125,16,Budget,VeryHigh-Usage,International,Hyundai|i10|Magna|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Automatic,Petrol,2012,118898,3,Karnataka,No,287496,12,Budget,High-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Petrol|Automatic
+BMW,X1,Sport,Luxury,Manual,Diesel,2014,114215,2,Karnataka,No,219615,10,Budget,High-Usage,International,BMW|X1|Sport|Luxury|Diesel|Manual
+Maruti Suzuki,Alto,Base,Hatchback,Manual,Petrol,2006,45344,2,Delhi,No,1011560,18,Premium,Medium-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|Petrol|Manual
+Honda,Jazz,E,Sedan,Manual,Diesel,2011,80690,3,Uttar Pradesh,No,647769,13,Mid-Range,High-Usage,International,Honda|Jazz|E|Sedan|Diesel|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Diesel,2022,90932,1,Maharashtra,No,669900,2,Mid-Range,High-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Diesel|Manual
+Tata,Tiago,XZA+,Hatchback,Automatic,Petrol,2022,46314,2,Karnataka,No,745360,2,Mid-Range,Medium-Usage,Indian,Tata|Tiago|XZA+|Hatchback|Petrol|Automatic
+Toyota,Etios,VX,Sedan,Manual,Diesel,2016,127445,1,Uttar Pradesh,No,758100,8,Mid-Range,VeryHigh-Usage,International,Toyota|Etios|VX|Sedan|Diesel|Manual
+Honda,City,V,Sedan,Manual,Petrol,2000,22047,2,Maharashtra,No,758670,24,Mid-Range,Low-Usage,International,Honda|City|V|Sedan|Petrol|Manual
+Hyundai,Aura,SX,Sedan,Manual,Diesel,2022,103174,2,Maharashtra,No,758670,2,Mid-Range,High-Usage,International,Hyundai|Aura|SX|Sedan|Diesel|Manual
+Honda,Amaze,E,Sedan,Manual,Petrol,2023,144139,1,Delhi,Yes,953499,1,Mid-Range,VeryHigh-Usage,International,Honda|Amaze|E|Sedan|Petrol|Manual
+Honda,Brio,ZX,Hatchback,Manual,Petrol,2014,11216,1,Maharashtra,No,653400,10,Mid-Range,Low-Usage,International,Honda|Brio|ZX|Hatchback|Petrol|Manual
+Tata,Nexon,XZ,SUV,Manual,Petrol,2022,157497,2,Gujarat,No,1143450,2,Premium,VeryHigh-Usage,Indian,Tata|Nexon|XZ|SUV|Petrol|Manual
+Hyundai,Verna,Magna,Sedan,Manual,Diesel,2017,120600,1,Tamil Nadu,No,384037,7,Economy,VeryHigh-Usage,International,Hyundai|Verna|Magna|Sedan|Diesel|Manual
+Mahindra,XUV500,W4,SUV,Automatic,Diesel,2016,44188,1,Maharashtra,No,355740,8,Economy,Medium-Usage,Indian,Mahindra|XUV500|W4|SUV|Diesel|Automatic
+Maruti Suzuki,Ertiga,V,MPV,Manual,Petrol,2021,100708,1,Delhi,No,1567500,3,Luxury,High-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Petrol|Manual
+Toyota,Urban Cruiser,G+,SUV,Manual,Diesel,2021,142401,1,Tamil Nadu,No,346500,3,Economy,VeryHigh-Usage,International,Toyota|Urban Cruiser|G+|SUV|Diesel|Manual
+Maruti Suzuki,Swift,Base,Sedan,Manual,Petrol,2008,147118,3,Delhi,Yes,116388,16,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Petrol,2017,42733,1,Maharashtra,No,997920,7,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Petrol|Manual
+Skoda,Kushaq,L&K,SUV,Manual,Diesel,2022,35785,1,Tamil Nadu,No,693000,2,Mid-Range,Medium-Usage,International,Skoda|Kushaq|L&K|SUV|Diesel|Manual
+Mahindra,Thar,W8,SUV,Manual,Petrol,2011,71195,1,Delhi,No,773734,13,Mid-Range,Medium-Usage,Indian,Mahindra|Thar|W8|SUV|Petrol|Manual
+Hyundai,i20,Asta,Hatchback,Automatic,Diesel,2017,125295,1,Delhi,No,190575,7,Budget,VeryHigh-Usage,International,Hyundai|i20|Asta|Hatchback|Diesel|Automatic
+Maruti Suzuki,Alto,Base,Hatchback,Manual,Petrol,2022,63764,1,West Bengal,No,1914000,2,Luxury,Medium-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Hybrid,2017,137083,1,Delhi,No,509355,7,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Hybrid|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Diesel,2021,135474,1,Kerala,No,1496250,3,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Diesel|Manual
+Toyota,Etios,V,Sedan,Automatic,Diesel,2012,40326,1,Karnataka,No,252890,12,Budget,Medium-Usage,International,Toyota|Etios|V|Sedan|Diesel|Automatic
+Nissan,Sunny,XL,Sedan,Manual,Diesel,2015,46546,2,Gujarat,No,836836,9,Mid-Range,Medium-Usage,International,Nissan|Sunny|XL|Sedan|Diesel|Manual
+Tata,Altroz,XZA,Hatchback,Manual,Petrol,2021,116671,2,Rajasthan,No,1065900,3,Premium,High-Usage,Indian,Tata|Altroz|XZA|Hatchback|Petrol|Manual
+Ford,Aspire,Trend,Sedan,Manual,Petrol,2016,67826,1,Maharashtra,No,381843,8,Economy,Medium-Usage,International,Ford|Aspire|Trend|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Petrol,2010,75387,1,Telangana,No,540035,14,Economy,High-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Manual
+Toyota,Glanza,E,Hatchback,Automatic,Electric,2019,105899,2,Delhi,No,1106859,5,Premium,High-Usage,International,Toyota|Glanza|E|Hatchback|Electric|Automatic
+Hyundai,Venue,SX(O),SUV,Automatic,Petrol,2020,68501,1,Maharashtra,No,552667,4,Economy,Medium-Usage,International,Hyundai|Venue|SX(O)|SUV|Petrol|Automatic
+Maruti Suzuki,Swift,ZX,Sedan,Manual,Petrol,2005,104855,2,West Bengal,No,204840,19,Budget,High-Usage,Indian,Maruti Suzuki|Swift|ZX|Sedan|Petrol|Manual
+MG,Astor,Savvy,SUV,Manual,Diesel,2023,38410,1,Karnataka,No,1732500,1,Luxury,Medium-Usage,International,MG|Astor|Savvy|SUV|Diesel|Manual
+Honda,Brio,S,Hatchback,Manual,Petrol,2015,66641,1,West Bengal,No,468930,9,Economy,Medium-Usage,International,Honda|Brio|S|Hatchback|Petrol|Manual
+Nissan,Magnite,XV Premium,SUV,Manual,CNG,2022,171516,1,Rajasthan,No,1137150,2,Premium,VeryHigh-Usage,International,Nissan|Magnite|XV Premium|SUV|CNG|Manual
+Toyota,Etios,VX,Sedan,Manual,Diesel,2013,82584,2,Tamil Nadu,No,792051,11,Mid-Range,High-Usage,International,Toyota|Etios|VX|Sedan|Diesel|Manual
+Range Rover,Discovery Sport,Autobiography,Luxury,Manual,Diesel,2018,81637,1,Karnataka,No,515823,6,Economy,High-Usage,International,Range Rover|Discovery Sport|Autobiography|Luxury|Diesel|Manual
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,CNG,2019,131648,1,Delhi,No,237006,5,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|CNG|Manual
+Hyundai,i20,Era,Hatchback,Automatic,Diesel,2022,114038,1,Delhi,No,1361250,2,Premium,High-Usage,International,Hyundai|i20|Era|Hatchback|Diesel|Automatic
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Diesel,2021,14402,1,Maharashtra,No,2090000,3,Luxury,Low-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Petrol,2015,29604,2,Maharashtra,No,405543,9,Economy,Low-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Petrol|Manual
+Honda,WR-V,E,SUV,Manual,Petrol,2017,57666,1,Andhra Pradesh,No,911216,7,Mid-Range,Medium-Usage,International,Honda|WR-V|E|SUV|Petrol|Manual
+Tata,Tiago,XZA,Hatchback,Manual,Petrol,2022,49510,2,Maharashtra,No,1355200,2,Premium,Medium-Usage,Indian,Tata|Tiago|XZA|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,ZX,Hatchback,Manual,Petrol,2017,85989,1,Tamil Nadu,No,289396,7,Budget,High-Usage,Indian,Maruti Suzuki|WagonR|ZX|Hatchback|Petrol|Manual
+Ford,Aspire,Titanium+,Sedan,Automatic,Diesel,2018,119803,2,Punjab,No,733840,6,Mid-Range,High-Usage,International,Ford|Aspire|Titanium+|Sedan|Diesel|Automatic
+Tata,Altroz,XE,Hatchback,Manual,CNG,2022,174565,1,Tamil Nadu,No,862125,2,Mid-Range,VeryHigh-Usage,Indian,Tata|Altroz|XE|Hatchback|CNG|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,Petrol,2015,58458,1,Telangana,No,200970,9,Budget,Medium-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Petrol|Manual
+Hyundai,Aura,SX,Sedan,Manual,Petrol,2020,126009,2,Karnataka,No,551760,4,Economy,VeryHigh-Usage,International,Hyundai|Aura|SX|Sedan|Petrol|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Diesel,2008,91281,2,Odisha,No,480031,16,Economy,High-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Diesel|Manual
+Nissan,Terrano,XV Premium,SUV,Manual,Petrol,2020,167324,2,Telangana,Yes,259206,4,Budget,VeryHigh-Usage,International,Nissan|Terrano|XV Premium|SUV|Petrol|Manual
+Mahindra,Bolero,AX3,SUV,Manual,Diesel,2017,179885,2,Delhi,No,160083,7,Budget,VeryHigh-Usage,Indian,Mahindra|Bolero|AX3|SUV|Diesel|Manual
+Honda,Jazz,ZX,Sedan,Manual,CNG,2020,111064,1,Karnataka,No,1527842,4,Luxury,High-Usage,International,Honda|Jazz|ZX|Sedan|CNG|Manual
+Mahindra,Bolero,W6,SUV,Manual,Petrol,2022,84465,2,Delhi,No,1591682,2,Luxury,High-Usage,Indian,Mahindra|Bolero|W6|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,L,MPV,Manual,Diesel,2023,48073,1,Delhi,No,1267200,1,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|Diesel|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Automatic,Petrol,2021,173977,1,Delhi,Yes,918988,3,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Automatic
+Toyota,Fortuner,VX,SUV,Manual,CNG,2012,48860,2,Delhi,No,796603,12,Mid-Range,Medium-Usage,International,Toyota|Fortuner|VX|SUV|CNG|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Petrol,2021,44001,2,Maharashtra,No,627264,3,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Petrol|Manual
+Honda,WR-V,VX,SUV,Manual,Petrol,2022,74861,1,Karnataka,Yes,521743,2,Economy,Medium-Usage,International,Honda|WR-V|VX|SUV|Petrol|Manual
+Volkswagen,Polo,Highline,Hatchback,Manual,Petrol,2015,16905,1,Maharashtra,No,308000,9,Economy,Low-Usage,International,Volkswagen|Polo|Highline|Hatchback|Petrol|Manual
+Mahindra,TUV300,W10,SUV,Manual,Petrol,2019,93584,1,Maharashtra,No,703395,5,Mid-Range,High-Usage,Indian,Mahindra|TUV300|W10|SUV|Petrol|Manual
+Hyundai,i10,Base,Hatchback,Manual,Petrol,2008,43560,1,Gujarat,No,726000,16,Mid-Range,Medium-Usage,International,Hyundai|i10|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,CNG,2022,162219,1,Telangana,No,1410750,2,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|CNG|Manual
+Mahindra,Scorpio,AX5,SUV,Manual,Petrol,2012,123230,3,West Bengal,No,178664,12,Budget,VeryHigh-Usage,Indian,Mahindra|Scorpio|AX5|SUV|Petrol|Manual
+Range Rover,Discovery Sport,Autobiography,Luxury,Manual,Petrol,2022,165767,1,West Bengal,No,635250,2,Mid-Range,VeryHigh-Usage,International,Range Rover|Discovery Sport|Autobiography|Luxury|Petrol|Manual
+Honda,Brio,VX,Hatchback,Manual,CNG,2011,51625,1,Rajasthan,No,388661,13,Economy,Medium-Usage,International,Honda|Brio|VX|Hatchback|CNG|Manual
+Maruti Suzuki,Dzire,L,Sedan,Manual,CNG,2008,130337,3,Kerala,No,280104,16,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|CNG|Manual
+Range Rover,Discovery Sport,SE,Luxury,Manual,Petrol,2016,31818,1,Karnataka,No,677600,8,Mid-Range,Medium-Usage,International,Range Rover|Discovery Sport|SE|Luxury|Petrol|Manual
+MG,ZS EV,Smart,Luxury,Manual,Petrol,2021,24818,1,Kerala,Yes,403480,3,Economy,Low-Usage,International,MG|ZS EV|Smart|Luxury|Petrol|Manual
+Tata,Tigor,XZA+,Sedan,Automatic,Diesel,2021,105369,2,Gujarat,No,227601,3,Budget,High-Usage,Indian,Tata|Tigor|XZA+|Sedan|Diesel|Automatic
+Maruti Suzuki,WagonR,L,Hatchback,Manual,Petrol,2011,11047,2,Maharashtra,No,817766,13,Mid-Range,Low-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Petrol|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Diesel,2017,142196,1,Maharashtra,No,981750,7,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Diesel|Manual
+Honda,Brio,ZX,Hatchback,Manual,Petrol,2018,146962,1,Jharkhand,No,323190,6,Economy,VeryHigh-Usage,International,Honda|Brio|ZX|Hatchback|Petrol|Manual
+Toyota,Glanza,E,Hatchback,Manual,Diesel,2019,78752,1,Maharashtra,No,1205820,5,Premium,High-Usage,International,Toyota|Glanza|E|Hatchback|Diesel|Manual
+Hyundai,Venue,Era,SUV,Manual,CNG,2022,151162,2,Maharashtra,No,1303533,2,Premium,VeryHigh-Usage,International,Hyundai|Venue|Era|SUV|CNG|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Diesel,2021,106046,2,Gujarat,No,217800,3,Budget,High-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Alto,ZX,Hatchback,Manual,Petrol,2015,97491,1,Gujarat,Yes,137216,9,Budget,High-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Petrol|Manual
+MG,Hector,Style,SUV,Manual,Petrol,2019,161500,2,Maharashtra,No,426888,5,Economy,VeryHigh-Usage,International,MG|Hector|Style|SUV|Petrol|Manual
+Maruti Suzuki,WagonR,V,Hatchback,Manual,Diesel,2003,39015,1,Delhi,No,726000,21,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|WagonR|V|Hatchback|Diesel|Manual
+Mahindra,XUV500,W8,SUV,Manual,Petrol,2013,101873,2,Karnataka,No,586971,11,Economy,High-Usage,Indian,Mahindra|XUV500|W8|SUV|Petrol|Manual
+Jaguar,XF,Prestige,Sedan,Manual,Petrol,2012,58004,1,Maharashtra,Yes,551348,12,Economy,Medium-Usage,International,Jaguar|XF|Prestige|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,Diesel,2015,87346,1,Gujarat,No,1205820,9,Premium,High-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Diesel|Manual
+Hyundai,i10,Sportz,Hatchback,Manual,Diesel,2013,116580,2,Telangana,No,598950,11,Economy,High-Usage,International,Hyundai|i10|Sportz|Hatchback|Diesel|Manual
+Hyundai,i10,SX,Hatchback,Automatic,Petrol,2008,94184,3,Delhi,No,347391,16,Economy,High-Usage,International,Hyundai|i10|SX|Hatchback|Petrol|Automatic
+Kia,Carens,HTE,MPV,Manual,CNG,2022,39933,1,Tamil Nadu,No,1045000,2,Premium,Medium-Usage,International,Kia|Carens|HTE|MPV|CNG|Manual
+Honda,Jazz,E,Sedan,Manual,Petrol,2022,30777,1,Karnataka,No,522500,2,Economy,Medium-Usage,International,Honda|Jazz|E|Sedan|Petrol|Manual
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Diesel,2022,142967,2,Karnataka,No,217800,2,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Diesel|Manual
+Mahindra,XUV500,W6,SUV,Manual,Diesel,2021,74413,1,Tamil Nadu,No,502425,3,Economy,Medium-Usage,Indian,Mahindra|XUV500|W6|SUV|Diesel|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Diesel,2020,143202,2,Delhi,No,1176120,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Diesel|Manual
+Maruti Suzuki,WagonR,ZX,Hatchback,Manual,CNG,2002,137156,2,Tamil Nadu,No,491618,22,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|ZX|Hatchback|CNG|Manual
+Honda,WR-V,ZX,SUV,Manual,Diesel,2021,86787,2,Karnataka,No,955009,3,Mid-Range,High-Usage,International,Honda|WR-V|ZX|SUV|Diesel|Manual
+Maruti Suzuki,Swift,V,Sedan,Manual,Petrol,2012,61079,1,Karnataka,No,850055,12,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Swift|V|Sedan|Petrol|Manual
+Hyundai,Grand i10,Base,Hatchback,Automatic,Petrol,2015,156358,1,Karnataka,No,317625,9,Economy,VeryHigh-Usage,International,Hyundai|Grand i10|Base|Hatchback|Petrol|Automatic
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,Petrol,2023,81282,1,Karnataka,No,1205820,1,Premium,High-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Manual
+Mahindra,XUV500,W11,SUV,Manual,Petrol,2018,51286,2,Punjab,No,694954,6,Mid-Range,Medium-Usage,Indian,Mahindra|XUV500|W11|SUV|Petrol|Manual
+MG,Hector,Savvy,SUV,Manual,Petrol,2023,13629,1,West Bengal,Yes,681317,1,Mid-Range,Low-Usage,International,MG|Hector|Savvy|SUV|Petrol|Manual
+Maruti Suzuki,Alto,V,Hatchback,Manual,Diesel,2013,83730,3,Maharashtra,No,315810,11,Economy,High-Usage,Indian,Maruti Suzuki|Alto|V|Hatchback|Diesel|Manual
+Ford,Endeavour,Trend,SUV,Manual,Petrol,2021,69876,2,Uttar Pradesh,No,840054,3,Mid-Range,Medium-Usage,International,Ford|Endeavour|Trend|SUV|Petrol|Manual
+Maruti Suzuki,Swift,Z,Sedan,Manual,Diesel,2015,86655,1,Tamil Nadu,No,467757,9,Economy,High-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|Diesel|Manual
+Kia,Carens,GTX+,MPV,Manual,Petrol,2023,117693,1,Karnataka,Yes,315436,1,Economy,High-Usage,International,Kia|Carens|GTX+|MPV|Petrol|Manual
+Renault,Duster,RXT,SUV,Manual,Diesel,2021,43565,2,Karnataka,No,1524600,3,Luxury,Medium-Usage,International,Renault|Duster|RXT|SUV|Diesel|Manual
+Honda,WR-V,V,SUV,Manual,Petrol,2020,158203,2,Tamil Nadu,No,1143450,4,Premium,VeryHigh-Usage,International,Honda|WR-V|V|SUV|Petrol|Manual
+Range Rover,Discovery Sport,HSE,Luxury,Manual,Electric,2016,108807,1,Uttar Pradesh,Yes,230931,8,Budget,High-Usage,International,Range Rover|Discovery Sport|HSE|Luxury|Electric|Manual
+Ford,Endeavour,Titanium+,SUV,Manual,Electric,2004,51189,2,Maharashtra,No,320989,20,Economy,Medium-Usage,International,Ford|Endeavour|Titanium+|SUV|Electric|Manual
+Renault,Kiger,RXT,SUV,Manual,Petrol,2023,68569,1,Karnataka,No,1306305,1,Premium,Medium-Usage,International,Renault|Kiger|RXT|SUV|Petrol|Manual
+Mahindra,XUV500,W4,SUV,Manual,Petrol,2018,93971,1,Andhra Pradesh,No,1093459,6,Premium,High-Usage,Indian,Mahindra|XUV500|W4|SUV|Petrol|Manual
+Tata,Tigor,XT,Sedan,Manual,Petrol,2017,85645,2,Maharashtra,No,168010,7,Budget,High-Usage,Indian,Tata|Tigor|XT|Sedan|Petrol|Manual
+Maruti Suzuki,Swift,Z,Sedan,Manual,Petrol,2022,140116,1,Telangana,No,411468,2,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|Z|Sedan|Petrol|Manual
+Tata,Nexon,XT,SUV,Automatic,Petrol,2018,135238,1,Telangana,No,1200622,6,Premium,VeryHigh-Usage,Indian,Tata|Nexon|XT|SUV|Petrol|Automatic
+Ford,EcoSport,Titanium,SUV,Manual,Petrol,2018,34049,1,Tamil Nadu,No,1212750,6,Premium,Medium-Usage,International,Ford|EcoSport|Titanium|SUV|Petrol|Manual
+Mahindra,TUV300,W8,SUV,Manual,Petrol,2020,142215,2,Gujarat,No,838530,4,Mid-Range,VeryHigh-Usage,Indian,Mahindra|TUV300|W8|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Diesel,2019,102605,1,Karnataka,No,1097250,5,Premium,High-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Diesel|Manual
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,Petrol,2023,74286,2,Delhi,No,1326402,1,Premium,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|Petrol|Manual
+Honda,City,V,Sedan,Manual,Diesel,2004,54278,2,Delhi,No,616040,20,Mid-Range,Medium-Usage,International,Honda|City|V|Sedan|Diesel|Manual
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Petrol,2023,43731,2,Madhya Pradesh,No,668800,1,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Petrol|Manual
+Toyota,Innova,V,MPV,Manual,Diesel,2006,127286,2,Gujarat,No,119790,18,Budget,VeryHigh-Usage,International,Toyota|Innova|V|MPV|Diesel|Manual
+Hyundai,Venue,Sportz,SUV,Manual,Petrol,2019,165144,2,Punjab,Yes,358898,5,Economy,VeryHigh-Usage,International,Hyundai|Venue|Sportz|SUV|Petrol|Manual
+Kia,Seltos,HTE,SUV,Automatic,Petrol,2019,146398,1,Karnataka,No,1133921,5,Premium,VeryHigh-Usage,International,Kia|Seltos|HTE|SUV|Petrol|Automatic
+Hyundai,Venue,Magna,SUV,Automatic,Petrol,2019,30315,2,Karnataka,No,626102,5,Mid-Range,Medium-Usage,International,Hyundai|Venue|Magna|SUV|Petrol|Automatic
+Toyota,Etios,VX,Sedan,Manual,Petrol,2010,98574,3,Delhi,No,487531,14,Economy,High-Usage,International,Toyota|Etios|VX|Sedan|Petrol|Manual
+Tata,Nexon,XZA+,SUV,Automatic,Diesel,2023,38820,1,Madhya Pradesh,No,768075,1,Mid-Range,Medium-Usage,Indian,Tata|Nexon|XZA+|SUV|Diesel|Automatic
+Maruti Suzuki,Swift,Base,Sedan,Automatic,Diesel,2013,87468,2,Karnataka,No,532434,11,Economy,High-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Diesel|Automatic
+Maruti Suzuki,Ertiga,L,MPV,Manual,Petrol,2012,108016,2,Telangana,No,114998,12,Budget,High-Usage,Indian,Maruti Suzuki|Ertiga|L|MPV|Petrol|Manual
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Diesel,2023,19666,1,Karnataka,No,440000,1,Economy,Low-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Diesel|Manual
+Toyota,Innova,VX,MPV,Manual,CNG,2020,53582,2,Karnataka,No,960062,4,Mid-Range,Medium-Usage,International,Toyota|Innova|VX|MPV|CNG|Manual
+Hyundai,Aura,Base,Sedan,Automatic,Petrol,2023,112130,1,Karnataka,No,1206975,1,Premium,High-Usage,International,Hyundai|Aura|Base|Sedan|Petrol|Automatic
+Tata,Tigor,XZA,Sedan,Manual,Petrol,2017,122147,2,Maharashtra,No,965580,7,Mid-Range,VeryHigh-Usage,Indian,Tata|Tigor|XZA|Sedan|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Petrol,2019,179341,2,Delhi,No,164656,5,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,L,Sedan,Manual,CNG,2013,29615,1,Tamil Nadu,No,1048344,11,Premium,Low-Usage,Indian,Maruti Suzuki|Swift|L|Sedan|CNG|Manual
+Toyota,Etios,G,Sedan,Manual,Diesel,2015,167663,1,Delhi,No,493762,9,Economy,VeryHigh-Usage,International,Toyota|Etios|G|Sedan|Diesel|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Diesel,2022,32195,1,West Bengal,No,1320000,2,Premium,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,Electric,2021,104349,1,Maharashtra,No,1724250,3,Luxury,High-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Electric|Manual
+Honda,WR-V,VX,SUV,Automatic,Diesel,2022,66839,2,Karnataka,No,1653581,2,Luxury,Medium-Usage,International,Honda|WR-V|VX|SUV|Diesel|Automatic
+Ford,EcoSport,Sports,SUV,Manual,Diesel,2016,30102,2,Karnataka,No,1351812,8,Premium,Medium-Usage,International,Ford|EcoSport|Sports|SUV|Diesel|Manual
+Maruti Suzuki,Celerio,L,Hatchback,Manual,Petrol,2016,32796,1,Punjab,No,1276800,8,Premium,Medium-Usage,Indian,Maruti Suzuki|Celerio|L|Hatchback|Petrol|Manual
+Honda,Amaze,VX,Sedan,Manual,Petrol,2021,85994,1,Punjab,No,1256280,3,Premium,High-Usage,International,Honda|Amaze|VX|Sedan|Petrol|Manual
+Mahindra,Bolero,W8,SUV,Manual,Diesel,2000,33424,2,Gujarat,No,838530,24,Mid-Range,Medium-Usage,Indian,Mahindra|Bolero|W8|SUV|Diesel|Manual
+Toyota,Glanza,G,Hatchback,Manual,Diesel,2022,149065,2,Delhi,No,1016400,2,Premium,VeryHigh-Usage,International,Toyota|Glanza|G|Hatchback|Diesel|Manual
+Toyota,Innova,G+,MPV,Manual,Petrol,2015,73325,1,West Bengal,No,1272810,9,Premium,Medium-Usage,International,Toyota|Innova|G+|MPV|Petrol|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,CNG,2015,108901,2,Tamil Nadu,No,482790,9,Economy,High-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|CNG|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,Petrol,2012,100953,2,Telangana,No,479160,12,Economy,High-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Petrol|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Manual,Diesel,2011,46732,1,Telangana,No,696960,13,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Diesel|Manual
+Hyundai,Grand i10,Sportz,Hatchback,Manual,Petrol,2016,101311,2,Gujarat,No,355740,8,Economy,High-Usage,International,Hyundai|Grand i10|Sportz|Hatchback|Petrol|Manual
+Tata,Altroz,XZA,Hatchback,Manual,Diesel,2022,29944,1,Delhi,No,770000,2,Mid-Range,Low-Usage,Indian,Tata|Altroz|XZA|Hatchback|Diesel|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Petrol,2020,40898,2,Maharashtra,Yes,867082,4,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Petrol|Manual
+Renault,Duster,RXZ,SUV,Manual,Petrol,2016,174742,1,Uttar Pradesh,No,628425,8,Mid-Range,VeryHigh-Usage,International,Renault|Duster|RXZ|SUV|Petrol|Manual
+Maruti Suzuki,Alto,ZX,Hatchback,Automatic,Diesel,2001,160961,2,Madhya Pradesh,No,696459,23,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|ZX|Hatchback|Diesel|Automatic
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Petrol,2022,125824,2,Tamil Nadu,No,943800,2,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Petrol|Manual
+Hyundai,Grand i10,Magna,Hatchback,Manual,Electric,2021,106042,1,Tamil Nadu,No,635250,3,Mid-Range,High-Usage,International,Hyundai|Grand i10|Magna|Hatchback|Electric|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Manual,CNG,2020,88072,1,Maharashtra,No,272745,4,Budget,High-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|CNG|Manual
+Tata,Altroz,XM,Hatchback,Automatic,Petrol,2020,48019,1,Delhi,No,2299000,4,Luxury,Medium-Usage,Indian,Tata|Altroz|XM|Hatchback|Petrol|Automatic
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Petrol,2017,99926,1,Tamil Nadu,No,281358,7,Budget,High-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Petrol|Manual
+Maruti Suzuki,Swift,Base,Sedan,Manual,Diesel,2006,96406,3,Tamil Nadu,No,525034,18,Economy,High-Usage,Indian,Maruti Suzuki|Swift|Base|Sedan|Diesel|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Petrol,2018,103296,1,Gujarat,No,474012,6,Economy,High-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Manual
+Honda,Jazz,E,Sedan,Manual,Diesel,2018,166832,2,West Bengal,No,144837,6,Budget,VeryHigh-Usage,International,Honda|Jazz|E|Sedan|Diesel|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Diesel,2020,19862,1,Andhra Pradesh,No,1296750,4,Premium,Low-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Diesel|Manual
+Volkswagen,Taigun,Highline,SUV,Automatic,Petrol,2022,164053,1,Maharashtra,No,1715175,2,Luxury,VeryHigh-Usage,International,Volkswagen|Taigun|Highline|SUV|Petrol|Automatic
+Tata,Tiago,XM,Hatchback,Manual,Diesel,2022,99068,2,Tamil Nadu,No,842160,2,Mid-Range,High-Usage,Indian,Tata|Tiago|XM|Hatchback|Diesel|Manual
+Volkswagen,Taigun,GT,SUV,Manual,Petrol,2022,117470,1,Karnataka,No,259875,2,Budget,High-Usage,International,Volkswagen|Taigun|GT|SUV|Petrol|Manual
+Nissan,Magnite,XV,SUV,Manual,Diesel,2020,162894,1,Telangana,No,606375,4,Mid-Range,VeryHigh-Usage,International,Nissan|Magnite|XV|SUV|Diesel|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Automatic,Diesel,2022,20493,1,Delhi,No,762300,2,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|Diesel|Automatic
+Maruti Suzuki,Swift,V,Sedan,Manual,Electric,2007,146793,3,Uttar Pradesh,No,583550,17,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|V|Sedan|Electric|Manual
+Ford,Aspire,Trend+,Sedan,Manual,Petrol,2019,135262,1,Delhi,Yes,653121,5,Mid-Range,VeryHigh-Usage,International,Ford|Aspire|Trend+|Sedan|Petrol|Manual
+Maruti Suzuki,Celerio,V,Hatchback,Manual,Diesel,2022,144048,2,Delhi,No,943800,2,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|V|Hatchback|Diesel|Manual
+Honda,Jazz,ZX,Sedan,Manual,Diesel,2022,166594,1,Karnataka,No,1354320,2,Premium,VeryHigh-Usage,International,Honda|Jazz|ZX|Sedan|Diesel|Manual
+Tata,Altroz,XZA,Hatchback,Manual,Petrol,2023,126934,1,West Bengal,No,1485000,1,Premium,VeryHigh-Usage,Indian,Tata|Altroz|XZA|Hatchback|Petrol|Manual
+Ford,Aspire,Sports,Sedan,Manual,Diesel,2019,135865,1,Karnataka,No,1097250,5,Premium,VeryHigh-Usage,International,Ford|Aspire|Sports|Sedan|Diesel|Manual
+Mahindra,Thar,W4,SUV,Manual,CNG,2017,110006,2,Kerala,No,262681,7,Budget,High-Usage,Indian,Mahindra|Thar|W4|SUV|CNG|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,Diesel,2021,59730,1,Gujarat,No,1722600,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Diesel|Manual
+Mahindra,Scorpio,W11,SUV,Manual,Diesel,2009,167939,3,Tamil Nadu,No,178664,15,Budget,VeryHigh-Usage,Indian,Mahindra|Scorpio|W11|SUV|Diesel|Manual
+Hyundai,Grand i10,Magna,Hatchback,Manual,Hybrid,2016,23800,1,Delhi,No,1536150,8,Luxury,Low-Usage,International,Hyundai|Grand i10|Magna|Hatchback|Hybrid|Manual
+Ford,Aspire,Ambiente,Sedan,Manual,Diesel,2021,87379,2,Delhi,No,720046,3,Mid-Range,High-Usage,International,Ford|Aspire|Ambiente|Sedan|Diesel|Manual
+Toyota,Fortuner,ZX,SUV,Manual,Diesel,2016,27040,2,Haryana,No,464531,8,Economy,Low-Usage,International,Toyota|Fortuner|ZX|SUV|Diesel|Manual
+Maruti Suzuki,Alto,Base,Hatchback,Automatic,Petrol,2008,154483,3,Tamil Nadu,No,748687,16,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|Petrol|Automatic
+Mahindra,XUV500,W11,SUV,Manual,Hybrid,2014,137554,3,Maharashtra,No,637830,10,Mid-Range,VeryHigh-Usage,Indian,Mahindra|XUV500|W11|SUV|Hybrid|Manual
+Hyundai,i20,Base,Hatchback,Manual,Petrol,2010,78481,2,Karnataka,No,231594,14,Budget,High-Usage,International,Hyundai|i20|Base|Hatchback|Petrol|Manual
+Mahindra,Scorpio,W11,SUV,Manual,Petrol,2023,73026,1,Punjab,No,1388520,1,Premium,Medium-Usage,Indian,Mahindra|Scorpio|W11|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,V,MPV,Automatic,Diesel,2013,172953,3,Uttar Pradesh,No,323296,11,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Diesel|Automatic
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Electric,2023,148865,2,Maharashtra,No,1277760,1,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Electric|Manual
+Honda,Amaze,S,Sedan,Manual,Diesel,2015,46494,1,Kerala,No,1073975,9,Premium,Medium-Usage,International,Honda|Amaze|S|Sedan|Diesel|Manual
+Hyundai,Grand i10,Sportz,Hatchback,Manual,Petrol,2014,151454,3,Delhi,No,646593,10,Mid-Range,VeryHigh-Usage,International,Hyundai|Grand i10|Sportz|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,Base,Hatchback,Manual,Petrol,2023,34462,1,Tamil Nadu,No,1430000,1,Premium,Medium-Usage,Indian,Maruti Suzuki|Alto|Base|Hatchback|Petrol|Manual
+Honda,WR-V,VX,SUV,Manual,Diesel,2017,70841,2,Maharashtra,No,990380,7,Mid-Range,Medium-Usage,International,Honda|WR-V|VX|SUV|Diesel|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,Petrol,2021,31250,1,Karnataka,No,1760000,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Petrol,2021,31226,1,Maharashtra,No,880000,3,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,Petrol,2012,160647,2,Karnataka,No,439230,12,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Petrol|Manual
+Hyundai,Creta,Magna,SUV,Manual,Petrol,2023,37141,1,Tamil Nadu,No,1732500,1,Luxury,Medium-Usage,International,Hyundai|Creta|Magna|SUV|Petrol|Manual
+Tata,Harrier,XZ,SUV,Manual,Diesel,2020,47257,1,Tamil Nadu,No,2310000,4,Luxury,Medium-Usage,Indian,Tata|Harrier|XZ|SUV|Diesel|Manual
+Maruti Suzuki,Baleno,L,Hatchback,Manual,Diesel,2020,80832,2,Tamil Nadu,No,1536099,4,Luxury,High-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|Diesel|Manual
+Ford,EcoSport,Ambiente,SUV,Manual,Diesel,2017,65245,1,Punjab,No,182243,7,Budget,Medium-Usage,International,Ford|EcoSport|Ambiente|SUV|Diesel|Manual
+Honda,City,S,Sedan,Automatic,Diesel,2011,32846,1,Gujarat,No,569002,13,Economy,Medium-Usage,International,Honda|City|S|Sedan|Diesel|Automatic
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,Petrol,2004,95707,3,Maharashtra,No,236857,20,Budget,High-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Petrol|Manual
+Hyundai,Grand i10,Sportz,Hatchback,Manual,Petrol,2021,102632,1,Gujarat,No,1485000,3,Premium,High-Usage,International,Hyundai|Grand i10|Sportz|Hatchback|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Diesel,2021,128719,1,Delhi,No,259875,3,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Diesel|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Diesel,2013,142650,2,Gujarat,No,646866,11,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Diesel|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Automatic,Petrol,2021,134666,1,Tamil Nadu,No,871200,3,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Petrol|Automatic
+Tata,Tigor,XT,Sedan,Manual,Petrol,2022,51870,1,Goa,No,1020727,2,Premium,Medium-Usage,Indian,Tata|Tigor|XT|Sedan|Petrol|Manual
+Ford,Figo,Sports,Sedan,Manual,Petrol,2013,13074,1,Tamil Nadu,No,402325,11,Economy,Low-Usage,International,Ford|Figo|Sports|Sedan|Petrol|Manual
+Tata,Nexon,XT,SUV,Automatic,Petrol,2021,134056,1,Uttar Pradesh,No,1398993,3,Premium,VeryHigh-Usage,Indian,Tata|Nexon|XT|SUV|Petrol|Automatic
+Maruti Suzuki,WagonR,Base,Hatchback,Manual,CNG,2018,135359,1,Gujarat,No,329175,6,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|CNG|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Automatic,CNG,2014,95489,3,Rajasthan,No,500207,10,Economy,High-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|CNG|Automatic
+Renault,Kiger,RXL,SUV,Manual,Petrol,2021,122977,2,Gujarat,No,1295910,3,Premium,VeryHigh-Usage,International,Renault|Kiger|RXL|SUV|Petrol|Manual
+Mahindra,TUV300,W8,SUV,Manual,Petrol,2020,29955,1,Karnataka,No,924000,4,Mid-Range,Low-Usage,Indian,Mahindra|TUV300|W8|SUV|Petrol|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Hybrid,2023,107273,2,Delhi,No,878169,1,Mid-Range,High-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Hybrid|Manual
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Diesel,2023,38684,1,Karnataka,No,1870000,1,Luxury,Medium-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Diesel|Manual
+Honda,WR-V,V,SUV,Automatic,Petrol,2017,175165,1,Maharashtra,No,1133921,7,Premium,VeryHigh-Usage,International,Honda|WR-V|V|SUV|Petrol|Automatic
+Maruti Suzuki,WagonR,Base,Hatchback,Automatic,Diesel,2010,91853,3,Telangana,No,347391,14,Economy,High-Usage,Indian,Maruti Suzuki|WagonR|Base|Hatchback|Diesel|Automatic
+Nissan,Terrano,XV Premium,SUV,Automatic,Petrol,2013,129142,2,Gujarat,No,507310,11,Economy,VeryHigh-Usage,International,Nissan|Terrano|XV Premium|SUV|Petrol|Automatic
+Honda,Amaze,ZX,Sedan,Manual,Diesel,2018,30092,1,Maharashtra,No,237006,6,Budget,Medium-Usage,International,Honda|Amaze|ZX|Sedan|Diesel|Manual
+Hyundai,Grand i10,Sportz,Hatchback,Manual,Petrol,2021,164978,1,Karnataka,No,1402500,3,Premium,VeryHigh-Usage,International,Hyundai|Grand i10|Sportz|Hatchback|Petrol|Manual
+Toyota,Fortuner,G,SUV,Automatic,Diesel,2020,114588,1,Maharashtra,No,1619887,4,Luxury,High-Usage,International,Toyota|Fortuner|G|SUV|Diesel|Automatic
+Chevrolet,Sail,LT,Sedan,Automatic,Petrol,2015,171872,2,Delhi,No,531069,9,Economy,VeryHigh-Usage,International,Chevrolet|Sail|LT|Sedan|Petrol|Automatic
+Jaguar,XE,R-Dynamic,Sedan,Manual,Petrol,2017,166954,2,Uttar Pradesh,No,166782,7,Budget,VeryHigh-Usage,International,Jaguar|XE|R-Dynamic|Sedan|Petrol|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Petrol,2017,131423,2,Rajasthan,No,783436,7,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Petrol|Manual
+Honda,Brio,V,Hatchback,Manual,Petrol,2012,27576,2,Delhi,Yes,163872,12,Budget,Low-Usage,International,Honda|Brio|V|Hatchback|Petrol|Manual
+Hyundai,Verna,SX(O),Sedan,Manual,Diesel,2023,68238,2,West Bengal,No,1120072,1,Premium,Medium-Usage,International,Hyundai|Verna|SX(O)|Sedan|Diesel|Manual
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,Petrol,2016,16914,1,Rajasthan,No,199500,8,Budget,Low-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,L,Hatchback,Automatic,Petrol,2020,14087,1,Maharashtra,No,1161600,4,Premium,Low-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Petrol|Automatic
+Volkswagen,Taigun,Highline+,SUV,Manual,Petrol,2021,125465,2,Tamil Nadu,No,686070,3,Mid-Range,VeryHigh-Usage,International,Volkswagen|Taigun|Highline+|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,V,MPV,Automatic,Petrol,2020,33971,1,Kerala,No,836000,4,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Petrol|Automatic
+Maruti Suzuki,Celerio,L,Hatchback,Manual,Petrol,2022,72606,1,Kerala,No,1348848,2,Premium,Medium-Usage,Indian,Maruti Suzuki|Celerio|L|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,Z,Hatchback,Manual,Petrol,2007,104711,3,Maharashtra,No,107198,17,Budget,High-Usage,Indian,Maruti Suzuki|Alto|Z|Hatchback|Petrol|Manual
+Renault,Duster,RXZ,SUV,Automatic,CNG,2020,155065,1,Kerala,No,781790,4,Mid-Range,VeryHigh-Usage,International,Renault|Duster|RXZ|SUV|CNG|Automatic
+Ford,Figo,Ambiente,Sedan,Manual,Petrol,2016,123531,2,Maharashtra,No,820743,8,Mid-Range,VeryHigh-Usage,International,Ford|Figo|Ambiente|Sedan|Petrol|Manual
+Mahindra,TUV300,AX7,SUV,Manual,Petrol,2019,146503,2,Kerala,No,414760,5,Economy,VeryHigh-Usage,Indian,Mahindra|TUV300|AX7|SUV|Petrol|Manual
+Ford,EcoSport,Ambiente,SUV,Automatic,Petrol,2021,46188,1,Rajasthan,No,548625,3,Economy,Medium-Usage,International,Ford|EcoSport|Ambiente|SUV|Petrol|Automatic
+Honda,Brio,S,Hatchback,Manual,Petrol,2019,47614,1,Karnataka,No,847000,5,Mid-Range,Medium-Usage,International,Honda|Brio|S|Hatchback|Petrol|Manual
+Kia,Carens,GTX,MPV,Manual,Petrol,2022,17541,1,Karnataka,No,1210000,2,Premium,Low-Usage,International,Kia|Carens|GTX|MPV|Petrol|Manual
+Tata,Altroz,XM,Hatchback,Manual,Petrol,2021,169080,2,Tamil Nadu,No,217800,3,Budget,VeryHigh-Usage,Indian,Tata|Altroz|XM|Hatchback|Petrol|Manual
+Honda,City,E,Sedan,Manual,Petrol,2002,131148,2,Gujarat,No,417268,22,Economy,VeryHigh-Usage,International,Honda|City|E|Sedan|Petrol|Manual
+Maruti Suzuki,Swift,ZX,Sedan,Automatic,Diesel,2009,55547,2,Telangana,No,731855,15,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Swift|ZX|Sedan|Diesel|Automatic
+Honda,WR-V,E,SUV,Manual,Diesel,2021,167329,1,Delhi,No,519750,3,Economy,VeryHigh-Usage,International,Honda|WR-V|E|SUV|Diesel|Manual
+Hyundai,i20,Sportz,Hatchback,Automatic,Petrol,2011,71370,1,Maharashtra,No,1157970,13,Premium,Medium-Usage,International,Hyundai|i20|Sportz|Hatchback|Petrol|Automatic
+Renault,Duster,RXL,SUV,Manual,Petrol,2013,99574,3,Uttar Pradesh,No,357977,11,Economy,High-Usage,International,Renault|Duster|RXL|SUV|Petrol|Manual
+Ford,Figo,Trend,Sedan,Manual,Petrol,2021,46505,1,Punjab,No,812250,3,Mid-Range,Medium-Usage,International,Ford|Figo|Trend|Sedan|Petrol|Manual
+Hyundai,Creta,Asta,SUV,Manual,Petrol,2019,118798,1,Delhi,No,1152112,5,Premium,High-Usage,International,Hyundai|Creta|Asta|SUV|Petrol|Manual
+Mahindra,XUV500,W4,SUV,Manual,CNG,2014,44156,2,Punjab,No,917301,10,Mid-Range,Medium-Usage,Indian,Mahindra|XUV500|W4|SUV|CNG|Manual
+Ford,Endeavour,Titanium,SUV,Manual,Petrol,2018,61975,2,Maharashtra,No,928481,6,Mid-Range,Medium-Usage,International,Ford|Endeavour|Titanium|SUV|Petrol|Manual
+Renault,Duster,RXT,SUV,Manual,Petrol,2020,125257,2,Maharashtra,Yes,521150,4,Economy,VeryHigh-Usage,International,Renault|Duster|RXT|SUV|Petrol|Manual
+Honda,Brio,ZX,Hatchback,Manual,Petrol,2012,35574,1,Uttar Pradesh,Yes,332268,12,Economy,Medium-Usage,International,Honda|Brio|ZX|Hatchback|Petrol|Manual
+Chevrolet,Beat,LS,Hatchback,Manual,Diesel,2012,103306,2,Karnataka,No,279510,12,Budget,High-Usage,International,Chevrolet|Beat|LS|Hatchback|Diesel|Manual
+Hyundai,Aura,Era,Sedan,Manual,Diesel,2022,59755,1,Gujarat,No,1727385,2,Luxury,Medium-Usage,International,Hyundai|Aura|Era|Sedan|Diesel|Manual
+Kia,Sonet,HTX,SUV,Manual,Petrol,2022,135915,1,Karnataka,No,1299375,2,Premium,VeryHigh-Usage,International,Kia|Sonet|HTX|SUV|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,Diesel,2017,26106,2,Maharashtra,No,731808,7,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|Diesel|Manual
+Tata,Altroz,XT,Hatchback,Manual,Petrol,2021,62461,2,Karnataka,No,842160,3,Mid-Range,Medium-Usage,Indian,Tata|Altroz|XT|Hatchback|Petrol|Manual
+Maruti Suzuki,Dzire,Z,Sedan,Manual,Diesel,2020,91914,2,Gujarat,No,336021,4,Economy,High-Usage,Indian,Maruti Suzuki|Dzire|Z|Sedan|Diesel|Manual
+Honda,Jazz,S,Sedan,Manual,Diesel,2014,44044,1,Madhya Pradesh,No,446737,10,Economy,Medium-Usage,International,Honda|Jazz|S|Sedan|Diesel|Manual
+Hyundai,Aura,Magna,Sedan,Automatic,Diesel,2020,132508,1,Delhi,No,1638037,4,Luxury,VeryHigh-Usage,International,Hyundai|Aura|Magna|Sedan|Diesel|Automatic
+Toyota,Fortuner,E,SUV,Manual,CNG,2013,114435,3,Karnataka,No,543138,11,Economy,High-Usage,International,Toyota|Fortuner|E|SUV|CNG|Manual
+Ford,EcoSport,Titanium,SUV,Manual,Petrol,2020,73307,2,Delhi,No,265280,4,Budget,Medium-Usage,International,Ford|EcoSport|Titanium|SUV|Petrol|Manual
+Honda,Jazz,VX,Sedan,Manual,Diesel,2015,169531,1,Maharashtra,No,1042387,9,Premium,VeryHigh-Usage,International,Honda|Jazz|VX|Sedan|Diesel|Manual
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Diesel,2019,137127,1,Karnataka,No,1060290,5,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Diesel|Manual
+MG,Astor,Smart,SUV,Manual,Petrol,2021,99484,1,Haryana,No,694260,3,Mid-Range,High-Usage,International,MG|Astor|Smart|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,Z,Hatchback,Manual,Petrol,2023,31652,1,Maharashtra,Yes,532719,1,Economy,Medium-Usage,Indian,Maruti Suzuki|Ignis|Z|Hatchback|Petrol|Manual
+Mahindra,TUV300,W11,SUV,Manual,Petrol,2017,43411,2,Maharashtra,No,498036,7,Economy,Medium-Usage,Indian,Mahindra|TUV300|W11|SUV|Petrol|Manual
+Tata,Tigor,XM,Sedan,Manual,Petrol,2023,74259,1,Delhi,No,545490,1,Economy,Medium-Usage,Indian,Tata|Tigor|XM|Sedan|Petrol|Manual
+Toyota,Fortuner,V,SUV,Manual,Petrol,2020,89606,1,Maharashtra,No,502425,4,Economy,High-Usage,International,Toyota|Fortuner|V|SUV|Petrol|Manual
+Honda,Jazz,E,Sedan,Automatic,Diesel,2009,12344,2,Telangana,No,222543,15,Budget,Low-Usage,International,Honda|Jazz|E|Sedan|Diesel|Automatic
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,CNG,2017,69715,2,Rajasthan,Yes,685203,7,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|CNG|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Petrol,2020,141208,2,Maharashtra,No,1089000,4,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Petrol|Manual
+Maruti Suzuki,WagonR,L,Hatchback,Manual,Diesel,2010,58709,1,Maharashtra,No,707414,14,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|WagonR|L|Hatchback|Diesel|Manual
+Tata,Tigor,XM,Sedan,Manual,Diesel,2018,67656,1,Maharashtra,No,381843,6,Economy,Medium-Usage,Indian,Tata|Tigor|XM|Sedan|Diesel|Manual
+Maruti Suzuki,Ertiga,Z,MPV,Manual,Diesel,2019,162285,1,Gujarat,No,788287,5,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|Diesel|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Automatic,Petrol,2021,32246,1,Maharashtra,No,1829520,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Petrol|Automatic
+Maruti Suzuki,Baleno,L,Hatchback,Manual,Petrol,2022,112985,2,Kerala,No,662112,2,Mid-Range,High-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,ZX,Hatchback,Manual,CNG,2015,45479,2,North East,No,360249,9,Economy,Medium-Usage,Indian,Maruti Suzuki|Baleno|ZX|Hatchback|CNG|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Diesel,2023,51705,1,Gujarat,No,1244100,1,Premium,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Manual,Petrol,2023,43297,1,Maharashtra,No,594000,1,Economy,Medium-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Petrol|Manual
+Honda,Amaze,E,Sedan,Manual,Petrol,2020,135251,1,Tamil Nadu,No,1410750,4,Premium,VeryHigh-Usage,International,Honda|Amaze|E|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Petrol,2021,134541,1,Gujarat,No,1015740,3,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Petrol|Manual
+Ford,Endeavour,Sports,SUV,Manual,Petrol,2017,36729,1,Maharashtra,No,404250,7,Economy,Medium-Usage,International,Ford|Endeavour|Sports|SUV|Petrol|Manual
+Honda,Amaze,E,Sedan,Manual,Diesel,2023,103096,2,Karnataka,No,1310430,1,Premium,High-Usage,International,Honda|Amaze|E|Sedan|Diesel|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,Petrol,2016,79126,2,Delhi,No,1179024,8,Premium,High-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Petrol|Manual
+MG,ZS EV,Style,Luxury,Manual,CNG,2021,12214,1,Maharashtra,No,1494350,3,Premium,Low-Usage,International,MG|ZS EV|Style|Luxury|CNG|Manual
+MG,ZS EV,Super,Luxury,Manual,Diesel,2023,114404,2,Karnataka,No,1197900,1,Premium,High-Usage,International,MG|ZS EV|Super|Luxury|Diesel|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,Diesel,2012,102095,2,Uttar Pradesh,No,551760,12,Economy,High-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Diesel|Manual
+Volkswagen,Polo,Trendline,Hatchback,Automatic,Hybrid,2015,97053,1,Delhi,No,1237975,9,Premium,High-Usage,International,Volkswagen|Polo|Trendline|Hatchback|Hybrid|Automatic
+Honda,City,V,Sedan,Manual,Petrol,2008,127305,2,Uttar Pradesh,No,491411,16,Economy,VeryHigh-Usage,International,Honda|City|V|Sedan|Petrol|Manual
+Hyundai,Grand i10,Magna,Hatchback,Manual,Diesel,2019,65268,2,Karnataka,No,235804,5,Budget,Medium-Usage,International,Hyundai|Grand i10|Magna|Hatchback|Diesel|Manual
+Toyota,Urban Cruiser,V,SUV,Manual,Petrol,2020,60473,2,Kerala,No,1221897,4,Premium,Medium-Usage,International,Toyota|Urban Cruiser|V|SUV|Petrol|Manual
+Tata,Tiago,XM,Hatchback,Automatic,Diesel,2018,104084,2,Odisha,No,869022,6,Mid-Range,High-Usage,Indian,Tata|Tiago|XM|Hatchback|Diesel|Automatic
+Ford,EcoSport,Sports,SUV,Manual,Diesel,2019,120684,2,Gujarat,No,320166,5,Economy,VeryHigh-Usage,International,Ford|EcoSport|Sports|SUV|Diesel|Manual
+Volkswagen,Vento,GT,Sedan,Manual,Petrol,2016,56833,1,Telangana,No,381843,8,Economy,Medium-Usage,International,Volkswagen|Vento|GT|Sedan|Petrol|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Diesel,2022,92628,1,Madhya Pradesh,No,267786,2,Budget,High-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Diesel|Manual
+Honda,Jazz,ZX,Sedan,Manual,CNG,2013,53825,1,Tamil Nadu,No,307820,11,Economy,Medium-Usage,International,Honda|Jazz|ZX|Sedan|CNG|Manual
+BMW,3 Series,Sport,Luxury,Automatic,Petrol,2005,65594,1,Tamil Nadu,No,891636,19,Mid-Range,Medium-Usage,International,BMW|3 Series|Sport|Luxury|Petrol|Automatic
+Maruti Suzuki,S-Presso,ZX,Hatchback,Manual,Diesel,2022,122082,2,Gujarat,No,1019304,2,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|ZX|Hatchback|Diesel|Manual
+Honda,Amaze,VX,Sedan,Automatic,Petrol,2020,70936,1,Telangana,No,1000065,4,Premium,Medium-Usage,International,Honda|Amaze|VX|Sedan|Petrol|Automatic
+Maruti Suzuki,S-Presso,Z,Hatchback,Manual,CNG,2020,29098,1,Gujarat,Yes,939639,4,Mid-Range,Low-Usage,Indian,Maruti Suzuki|S-Presso|Z|Hatchback|CNG|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,Petrol,2022,61119,1,Kerala,No,1405050,2,Premium,Medium-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Petrol|Manual
+Maruti Suzuki,Ertiga,Z,MPV,Manual,CNG,2012,59042,1,Gujarat,No,735047,12,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Ertiga|Z|MPV|CNG|Manual
+Hyundai,i10,Magna,Hatchback,Manual,Petrol,2012,168055,3,Tamil Nadu,No,680625,12,Mid-Range,VeryHigh-Usage,International,Hyundai|i10|Magna|Hatchback|Petrol|Manual
+Tata,Tiago,XM,Hatchback,Manual,Petrol,2019,120952,1,Telangana,Yes,236957,5,Budget,VeryHigh-Usage,Indian,Tata|Tiago|XM|Hatchback|Petrol|Manual
+Tata,Nexon,XM,SUV,Automatic,Hybrid,2023,168295,2,Tamil Nadu,No,1496776,1,Premium,VeryHigh-Usage,Indian,Tata|Nexon|XM|SUV|Hybrid|Automatic
+Toyota,Urban Cruiser,G+,SUV,Manual,Petrol,2020,81326,1,Delhi,No,1406790,4,Premium,High-Usage,International,Toyota|Urban Cruiser|G+|SUV|Petrol|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Petrol,2017,14579,2,Uttar Pradesh,No,1074427,7,Premium,Low-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Petrol|Manual
+Maruti Suzuki,Swift,ZX,Sedan,Manual,Petrol,2018,35052,2,Gujarat,No,1112348,6,Premium,Medium-Usage,Indian,Maruti Suzuki|Swift|ZX|Sedan|Petrol|Manual
+Maruti Suzuki,Alto,L,Hatchback,Automatic,Petrol,2023,135996,2,Maharashtra,No,1456646,1,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Petrol|Automatic
+Maruti Suzuki,Swift,ZX,Sedan,Manual,Diesel,2009,162942,3,Karnataka,No,384076,15,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Swift|ZX|Sedan|Diesel|Manual
+Maruti Suzuki,Ertiga,V,MPV,Manual,Petrol,2021,22600,1,Karnataka,No,990000,3,Mid-Range,Low-Usage,Indian,Maruti Suzuki|Ertiga|V|MPV|Petrol|Manual
+Maruti Suzuki,Dzire,Base,Sedan,Manual,Petrol,2017,42094,2,Andhra Pradesh,No,555940,7,Economy,Medium-Usage,Indian,Maruti Suzuki|Dzire|Base|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,L,Sedan,Manual,Diesel,2023,131534,1,Telangana,No,752400,1,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|L|Sedan|Diesel|Manual
+Maruti Suzuki,Baleno,Z,Hatchback,Manual,CNG,2017,167543,2,Delhi,No,709701,7,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|Z|Hatchback|CNG|Manual
+Ford,Aspire,Trend,Sedan,Manual,Petrol,2019,28673,2,Gujarat,No,1094324,5,Premium,Low-Usage,International,Ford|Aspire|Trend|Sedan|Petrol|Manual
+Maruti Suzuki,Baleno,V,Hatchback,Manual,Diesel,2015,149782,1,Maharashtra,No,866250,9,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|V|Hatchback|Diesel|Manual
+Nissan,Micra,XE,Hatchback,Manual,Petrol,2017,43904,1,Gujarat,No,1001000,7,Premium,Medium-Usage,International,Nissan|Micra|XE|Hatchback|Petrol|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Petrol,2023,67509,1,Delhi,No,1052700,1,Premium,Medium-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,WagonR,Z,Hatchback,Manual,Diesel,2014,83445,2,Maharashtra,No,680886,10,Mid-Range,High-Usage,Indian,Maruti Suzuki|WagonR|Z|Hatchback|Diesel|Manual
+Maruti Suzuki,Alto,Z,Hatchback,Manual,CNG,2002,164620,2,Maharashtra,No,238981,22,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|Z|Hatchback|CNG|Manual
+Honda,City,VX,Sedan,Manual,Diesel,2012,142510,3,Kerala,No,139605,12,Budget,VeryHigh-Usage,International,Honda|City|VX|Sedan|Diesel|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Diesel,2021,131286,1,Maharashtra,No,907500,3,Mid-Range,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Diesel|Manual
+Hyundai,Creta,SX,SUV,Manual,Diesel,2022,49194,2,Uttar Pradesh,Yes,452363,2,Economy,Medium-Usage,International,Hyundai|Creta|SX|SUV|Diesel|Manual
+Maruti Suzuki,Ertiga,Base,MPV,Manual,Hybrid,2018,163469,1,Maharashtra,No,1152112,6,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Ertiga|Base|MPV|Hybrid|Manual
+Maruti Suzuki,Ignis,ZX,Hatchback,Manual,Petrol,2023,104299,1,Maharashtra,No,267300,1,Budget,High-Usage,Indian,Maruti Suzuki|Ignis|ZX|Hatchback|Petrol|Manual
+Maruti Suzuki,S-Presso,L,Hatchback,Manual,Petrol,2023,155547,2,Gujarat,No,487872,1,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|S-Presso|L|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,L,Hatchback,Manual,Petrol,2021,50370,1,Maharashtra,No,1837440,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|Baleno|L|Hatchback|Petrol|Manual
+Hyundai,i10,Era,Hatchback,Manual,Hybrid,2009,124728,3,Delhi,No,357328,15,Economy,VeryHigh-Usage,International,Hyundai|i10|Era|Hatchback|Hybrid|Manual
+Jaguar,XE,Prestige,Sedan,Manual,Diesel,2022,160257,2,Tamil Nadu,No,1034550,2,Premium,VeryHigh-Usage,International,Jaguar|XE|Prestige|Sedan|Diesel|Manual
+Range Rover,Velar,SE,Luxury,Manual,Petrol,2021,146958,2,Tamil Nadu,No,638880,3,Mid-Range,VeryHigh-Usage,International,Range Rover|Velar|SE|Luxury|Petrol|Manual
+Mahindra,Scorpio,W8,SUV,Manual,Hybrid,2006,109704,2,Karnataka,No,352182,18,Economy,High-Usage,Indian,Mahindra|Scorpio|W8|SUV|Hybrid|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Petrol,2019,141805,1,Tamil Nadu,No,1030837,5,Premium,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Petrol|Manual
+Hyundai,Verna,Magna,Sedan,Manual,Diesel,2007,47952,2,Telangana,No,151734,17,Budget,Medium-Usage,International,Hyundai|Verna|Magna|Sedan|Diesel|Manual
+Audi,Q5,Premium Plus,Luxury,Manual,Petrol,2014,100406,2,Delhi,No,790614,10,Mid-Range,High-Usage,International,Audi|Q5|Premium Plus|Luxury|Petrol|Manual
+Volkswagen,Taigun,Highline,SUV,Manual,CNG,2021,66520,1,Delhi,No,954607,3,Mid-Range,Medium-Usage,International,Volkswagen|Taigun|Highline|SUV|CNG|Manual
+Toyota,Urban Cruiser,G+,SUV,Manual,Petrol,2021,65705,1,Maharashtra,No,1607760,3,Luxury,Medium-Usage,International,Toyota|Urban Cruiser|G+|SUV|Petrol|Manual
+Honda,Brio,S,Hatchback,Manual,Petrol,2012,12200,2,Karnataka,Yes,287745,12,Budget,Low-Usage,International,Honda|Brio|S|Hatchback|Petrol|Manual
+Maruti Suzuki,Alto,L,Hatchback,Manual,Diesel,2007,150146,2,Uttar Pradesh,Yes,365143,17,Economy,VeryHigh-Usage,Indian,Maruti Suzuki|Alto|L|Hatchback|Diesel|Manual
+Tata,Harrier,XZA,SUV,Automatic,Petrol,2019,26187,1,Delhi,No,1245090,5,Premium,Low-Usage,Indian,Tata|Harrier|XZA|SUV|Petrol|Automatic
+Skoda,Rapid,Style,Sedan,Manual,Petrol,2017,154833,1,Uttar Pradesh,No,379050,7,Economy,VeryHigh-Usage,International,Skoda|Rapid|Style|Sedan|Petrol|Manual
+Toyota,Urban Cruiser,VX,SUV,Manual,Petrol,2020,138030,1,Tamil Nadu,No,866250,4,Mid-Range,VeryHigh-Usage,International,Toyota|Urban Cruiser|VX|SUV|Petrol|Manual
+Hyundai,Aura,Sportz,Sedan,Manual,Petrol,2022,90256,2,Gujarat,No,880057,2,Mid-Range,High-Usage,International,Hyundai|Aura|Sportz|Sedan|Petrol|Manual
+Maruti Suzuki,Dzire,V,Sedan,Manual,Petrol,2013,162999,3,Maharashtra,No,290967,11,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Dzire|V|Sedan|Petrol|Manual
+Hyundai,Creta,Era,SUV,Manual,CNG,2017,133287,1,Maharashtra,No,1152112,7,Premium,VeryHigh-Usage,International,Hyundai|Creta|Era|SUV|CNG|Manual
+Maruti Suzuki,Swift,ZX,Sedan,Manual,Diesel,2016,65625,2,West Bengal,No,604839,8,Mid-Range,Medium-Usage,Indian,Maruti Suzuki|Swift|ZX|Sedan|Diesel|Manual
+Mahindra,TUV300,W4,SUV,Manual,Petrol,2020,91220,2,Maharashtra,No,1503255,4,Luxury,High-Usage,Indian,Mahindra|TUV300|W4|SUV|Petrol|Manual
+Maruti Suzuki,Ignis,V,Hatchback,Automatic,Petrol,2022,102088,1,Tamil Nadu,No,544500,2,Economy,High-Usage,Indian,Maruti Suzuki|Ignis|V|Hatchback|Petrol|Automatic
+Maruti Suzuki,Dzire,ZX,Sedan,Manual,Diesel,2014,19027,1,Gujarat,No,496584,10,Economy,Low-Usage,Indian,Maruti Suzuki|Dzire|ZX|Sedan|Diesel|Manual
+Honda,Brio,S,Hatchback,Manual,Petrol,2011,109308,2,Delhi,No,199650,13,Budget,High-Usage,International,Honda|Brio|S|Hatchback|Petrol|Manual
+BMW,3 Series,M Sport,Luxury,Automatic,Diesel,2019,28658,1,Delhi,No,1211210,5,Premium,Low-Usage,International,BMW|3 Series|M Sport|Luxury|Diesel|Automatic
+Maruti Suzuki,Ignis,Base,Hatchback,Manual,Petrol,2023,56047,2,Tamil Nadu,No,1010592,1,Premium,Medium-Usage,Indian,Maruti Suzuki|Ignis|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,S-Presso,Base,Hatchback,Manual,Petrol,2023,113292,1,Tamil Nadu,No,247500,1,Budget,High-Usage,Indian,Maruti Suzuki|S-Presso|Base|Hatchback|Petrol|Manual
+Maruti Suzuki,Baleno,Base,Hatchback,Manual,Diesel,2015,126486,1,Telangana,No,231000,9,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Baleno|Base|Hatchback|Diesel|Manual
+Maruti Suzuki,Celerio,ZX,Hatchback,Manual,Petrol,2017,125214,2,Delhi,No,219542,7,Budget,VeryHigh-Usage,Indian,Maruti Suzuki|Celerio|ZX|Hatchback|Petrol|Manual
+Hyundai,Verna,SX(O),Sedan,Manual,Diesel,2019,132011,1,Haryana,No,473812,5,Economy,VeryHigh-Usage,International,Hyundai|Verna|SX(O)|Sedan|Diesel|Manual
+Nissan,Terrano,XV Premium,SUV,Manual,CNG,2016,37174,2,Karnataka,No,743496,8,Mid-Range,Medium-Usage,International,Nissan|Terrano|XV Premium|SUV|CNG|Manual
+Honda,WR-V,S,SUV,Manual,Diesel,2021,140457,1,Delhi,No,606375,3,Mid-Range,VeryHigh-Usage,International,Honda|WR-V|S|SUV|Diesel|Manual
+Toyota,Glanza,E,Hatchback,Manual,Diesel,2022,46266,1,Uttar Pradesh,No,1805000,2,Luxury,Medium-Usage,International,Toyota|Glanza|E|Hatchback|Diesel|Manual
+Ford,Aspire,Ambiente,Sedan,Automatic,CNG,2017,162087,1,West Bengal,No,745307,7,Mid-Range,VeryHigh-Usage,International,Ford|Aspire|Ambiente|Sedan|CNG|Automatic
+Hyundai,Creta,Base,SUV,Manual,Petrol,2021,133126,1,Rajasthan,No,1197000,3,Premium,VeryHigh-Usage,International,Hyundai|Creta|Base|SUV|Petrol|Manual
+Mahindra,TUV300,W10,SUV,Manual,CNG,2017,91741,1,Andhra Pradesh,No,346262,7,Economy,High-Usage,Indian,Mahindra|TUV300|W10|SUV|CNG|Manual
+Mahindra,Bolero,W11,SUV,Manual,Diesel,2002,87707,2,Maharashtra,No,875425,22,Mid-Range,High-Usage,Indian,Mahindra|Bolero|W11|SUV|Diesel|Manual
+Hyundai,i10,Magna,Hatchback,Manual,CNG,2009,51005,1,Delhi,Yes,364264,15,Economy,Medium-Usage,International,Hyundai|i10|Magna|Hatchback|CNG|Manual
+Hyundai,Aura,Sportz,Sedan,Manual,Petrol,2023,150136,2,Telangana,No,413820,1,Economy,VeryHigh-Usage,International,Hyundai|Aura|Sportz|Sedan|Petrol|Manual
+Hyundai,i20,Asta,Hatchback,Manual,Diesel,2022,51352,1,Maharashtra,No,1531200,2,Luxury,Medium-Usage,International,Hyundai|i20|Asta|Hatchback|Diesel|Manual
+Honda,Amaze,V,Sedan,Manual,Petrol,2016,112878,1,Gujarat,No,164587,8,Budget,High-Usage,International,Honda|Amaze|V|Sedan|Petrol|Manual
+Ford,Aspire,Trend,Sedan,Manual,Diesel,2019,41933,2,West Bengal,No,450604,5,Economy,Medium-Usage,International,Ford|Aspire|Trend|Sedan|Diesel|Manual
+Maruti Suzuki,Ertiga,ZX,MPV,Manual,Petrol,2016,115741,1,Uttar Pradesh,No,215460,8,Budget,High-Usage,Indian,Maruti Suzuki|Ertiga|ZX|MPV|Petrol|Manual
+Toyota,Urban Cruiser,G+,SUV,Manual,Petrol,2022,133416,1,Puducherry,No,523687,2,Economy,VeryHigh-Usage,International,Toyota|Urban Cruiser|G+|SUV|Petrol|Manual
+Maruti Suzuki,Celerio,Z,Hatchback,Manual,Diesel,2022,81136,1,Delhi,No,602910,2,Mid-Range,High-Usage,Indian,Maruti Suzuki|Celerio|Z|Hatchback|Diesel|Manual
+Maruti Suzuki,Celerio,V,Hatchback,Manual,CNG,2021,67995,1,Delhi,No,1636470,3,Luxury,Medium-Usage,Indian,Maruti Suzuki|Celerio|V|Hatchback|CNG|Manual
+Maruti Suzuki,S-Presso,V,Hatchback,Manual,Petrol,2023,51528,1,Maharashtra,No,1722600,1,Luxury,Medium-Usage,Indian,Maruti Suzuki|S-Presso|V|Hatchback|Petrol|Manual
+Maruti Suzuki,Celerio,Base,Hatchback,Manual,CNG,2014,77387,1,Telangana,No,350022,10,Economy,High-Usage,Indian,Maruti Suzuki|Celerio|Base|Hatchback|CNG|Manual
