@@ -5,6 +5,11 @@
 
 An interactive Power BI dashboard designed to analyze the Indian automobile market, understand brand performance, and explore vehicle resale intelligence.
 
+## Project File
+The Power BI dashboard is available in this repository:
+
+`Indian Automobile Market Analytics.pbix`
+
 ## Dashboard Pages
 
 ### 1. Automobile Market Insights
@@ -17,28 +22,11 @@ Analyzes automobile brands and compares their market performance.
 Explores vehicle resale information and insights.
 
 ## Tools & Technologies
-
 - Microsoft Power BI
 - Power Query
 - DAX
 - Data Visualization
 - Data Analytics
-
-## Dashboard Screenshots
-
-### 1-Automobile Market Insights
-Automobile Insights - (automobile-insights.png)
-
-### 2-Brand Performance
-Brand Performance - (brand-performance.png)
-
-### 3-Resale Intelligence
-Resale Intelligence - (resale-intelligence.png)
-
-## Project File
-The Power BI dashboard is available in this repository:
-
-`Indian Automobile Market Analytics.pbix`
 
 ## Key Findings & Business Insights
 This dashboard was developed to explore the Indian automobile market and derive meaningful insights through interactive data visualization.
@@ -72,13 +60,10 @@ This dashboard was developed to explore the Indian automobile market and derive 
 *Note: These are the analytical questions explored by the dashboard.*
 
 ## Key Learning Outcomes
-
 - Interactive dashboard development
 - Data visualization and analysis
 - KPI reporting
 - Business insights and analytical storytelling
 
-## Author
-
---Om Joshi
+## Build By- Om Joshi
 Github - (https://github.com/omjoshi28/Indian-Automobile-Market-Analytics)
